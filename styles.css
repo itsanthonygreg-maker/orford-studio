@@ -1,0 +1,147 @@
+/* Orford Studio site (renamed 7 Dec 2026; earlier names Angels Agency, Tapline Studio, Pinline Studio).
+   Brand: ink teal, warm paper, one gold accent (the halo). Avenir Next where the device has it (every iPhone and Mac),
+   then the platform's own sans. The one bold element is the pair of phones in the hero; everything else stays quiet. */
+:root {
+  --ink: #0E3B43;
+  --ink-2: #3E5F64;
+  --paper: #F2F5F4;   /* cool mist, a pale tint of the ink teal */
+  --white: #FFFFFF;
+  --halo: #E9A23B;
+  --rule: #D3DCDA;
+  --sans: "Avenir Next", Avenir, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --measure: 38rem;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6; }
+a { color: var(--ink); text-underline-offset: 3px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--halo); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2.1rem, 6.2vw, 3.6rem); font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); font-weight: 700; letter-spacing: -0.01em; margin-bottom: 1rem; }
+h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: .35rem; }
+p { margin: 0 0 1rem; max-width: var(--measure); }
+
+/* header */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem var(--gutter); border-bottom: 1px solid var(--rule); }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+.mark { width: 40px; height: 40px; flex: none; }
+.top nav { display: flex; gap: 1.4rem; align-items: center; }
+.top nav a { text-decoration: none; font-weight: 500; color: var(--ink-2); }
+.top nav a:hover { color: var(--ink); text-decoration: underline; }
+.top nav .nav-cta { color: var(--ink); font-weight: 600; }
+@media (max-width: 720px) { .top nav a:not(.nav-cta) { display: none; } }
+
+main > section { padding: clamp(3rem, 8vw, 5.5rem) var(--gutter); max-width: 72rem; margin: 0 auto; }
+
+/* hero */
+.hero { display: grid; gap: 3rem; align-items: center; }
+@media (min-width: 900px) { .hero { grid-template-columns: 1.15fr 1fr; gap: 4rem; } }
+.lede { font-size: 1.2rem; color: var(--ink-2); margin-top: 1.25rem; }
+.promise { font-weight: 600; font-size: 1.15rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: .8rem 1.4rem; border-radius: 999px; background: var(--ink); color: var(--paper); font-weight: 600; text-decoration: none; }
+.btn:hover { background: #164C55; }
+.btn-quiet { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.btn-quiet:hover { background: var(--white); }
+
+/* the two phones */
+.phones { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(.9rem, 3vw, 1.6rem); max-width: 30rem; justify-self: center; width: 100%; }
+@media (max-width: 899px) { .phones { max-width: 24rem; } }
+.phone { aspect-ratio: 9 / 18.5; border-radius: 30px; background: #12262A; padding: 9px; box-shadow: 0 18px 36px -20px rgba(0, 0, 0, .35); }
+.screen { height: 100%; border-radius: 22px; overflow: hidden; position: relative; }
+.phone-before .screen { background: #EDEDED; }
+.shrunk { padding: 10px 7px; display: flex; flex-direction: column; gap: 5px; }
+.shrunk i, .shrunk b { display: block; background: #B9B9B9; height: 3px; border-radius: 1px; }
+.shrunk b { height: 14px; background: #CFCFCF; }
+.s-bar { height: 16px; background: #7A8A9A; }
+.s-row { display: flex; gap: 3px; }
+.s-row i { flex: 1; height: 5px; background: #9AA6B2; }
+.s-cols { display: grid; grid-template-columns: 1fr 2.6fr; gap: 5px; }
+.s-side, .s-main { display: flex; flex-direction: column; gap: 4px; }
+.s-side i { height: 4px; background: #A9B3BD; }
+.s-foot { height: 12px; background: #9AA6B2; margin-top: 4px; }
+.phone-after .screen { background: var(--white); padding: 16px 13px; display: flex; flex-direction: column; gap: 9px; }
+.a-head { font-weight: 700; font-size: .78rem; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.a-title { font-weight: 700; font-size: 1.02rem; line-height: 1.2; margin-top: 4px; }
+.a-line { height: 7px; border-radius: 4px; background: #DDE5E3; }
+.a-line.short { width: 65%; }
+.a-hours { display: flex; justify-content: space-between; font-size: .66rem; color: var(--ink-2); background: var(--paper); border-radius: 8px; padding: 7px 8px; margin-top: 4px; }
+.a-call { position: absolute; left: 10px; right: 10px; bottom: 12px; background: var(--ink); color: var(--paper); text-align: center; font-weight: 700; font-size: .8rem; padding: 8px 6px; border-radius: 999px; border: 3px solid var(--halo); }
+.a-list { list-style: none; margin: 2px 0 0; padding: 0; font-size: .72rem; font-weight: 600; }
+.a-list li { padding: 7px 0; border-bottom: 1px solid #E6ECEB; }
+.phones figcaption { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: inherit; font-size: .9rem; color: var(--ink-2); text-align: center; }
+
+/* pay band: the one full-colour section */
+main > section.pay { background: var(--ink); color: var(--paper); border-radius: 28px; margin: 0 var(--gutter); padding: clamp(2.2rem, 6vw, 3.6rem) clamp(1.4rem, 5vw, 3.6rem); }
+.pay p { color: #F7FAF9; font-size: 1.15rem; }
+.pay h2 { color: var(--paper); }
+@media (min-width: 1250px) { main > section.pay { margin: 0 auto; } }
+
+/* steps: a real sequence, so numbered */
+.steps { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 2rem; counter-reset: step; }
+@media (min-width: 900px) { .steps { grid-template-columns: repeat(4, 1fr); gap: 2.2rem; } }
+.steps li { counter-increment: step; border-top: 2px solid var(--ink); padding-top: 1rem; }
+.steps li::before { content: counter(step); display: block; font-weight: 700; font-size: 1.9rem; color: var(--halo); line-height: 1; margin-bottom: .6rem; }
+.steps p { color: var(--ink-2); margin: 0; }
+
+/* price */
+.price-grid { display: grid; gap: 2.5rem; margin-top: 1.5rem; }
+@media (min-width: 900px) { .price-grid { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+.amount { font-size: clamp(2.6rem, 7vw, 3.4rem); font-weight: 700; line-height: 1; margin: 0; letter-spacing: -0.02em; }
+.amount small { font-size: 1.1rem; font-weight: 600; letter-spacing: 0; }
+.amount-note { color: var(--ink-2); margin: .5rem 0 1.2rem; }
+.price-item ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+.price-item li { padding: .7rem 0 .7rem 1.6rem; border-bottom: 1px solid var(--rule); position: relative; }
+.price-item li::before { content: ""; position: absolute; left: .2rem; top: 1.15rem; width: .55rem; height: .55rem; border-radius: 50%; border: 2px solid var(--halo); }
+.not-included { margin-top: 2rem; color: var(--ink-2); font-size: .98rem; }
+
+.reassure { color: var(--ink-2); font-size: .98rem; margin-top: .9rem; }
+
+/* AI search: text beside an assistant answer, the second illustration on the page */
+.ai { display: grid; gap: 2.5rem; align-items: center; border-top: 1px solid var(--rule); }
+@media (min-width: 900px) { .ai { grid-template-columns: 1.15fr 1fr; gap: 4rem; } }
+.ai-sub { font-weight: 600; margin: 1.4rem 0 .6rem; }
+.ticks { list-style: none; margin: 0 0 1.4rem; padding: 0; max-width: var(--measure); }
+.ticks li { position: relative; padding: .45rem 0 .45rem 1.9rem; }
+/* a drawn tick (gold), as an image so it carries no border */
+.ticks li::before { content: ""; position: absolute; left: 0; top: .7rem; width: 1.1rem; height: 1.1rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='%23E9A23B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain; }
+.honest { color: var(--ink-2); }
+/* the assistant exchange: two bubbles straight on the page, no outer card */
+.ask { margin: 0; justify-self: center; width: 100%; max-width: 26rem; }
+.ask-card { display: grid; gap: .9rem; }
+.bubble { margin: 0; max-width: none; border-radius: 20px; padding: .9rem 1.05rem; font-size: .98rem; line-height: 1.45; }
+.bubble.q { justify-self: end; max-width: 85%; background: var(--ink); color: var(--paper); border-bottom-right-radius: 6px; }
+.bubble.a { background: var(--white); border-bottom-left-radius: 6px; box-shadow: 0 14px 30px -22px rgba(0, 0, 0, .3); }
+.bubble.a p { margin: 0 0 .6rem; }
+.a-meta { display: grid; gap: .15rem; color: var(--ink-2); font-size: .9rem; }
+.bubble.a .a-btn { margin: .3rem 0 0; font-weight: 700; color: var(--ink); text-decoration: underline;
+  text-decoration-color: var(--halo); text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.ask figcaption { text-align: center; color: var(--ink-2); font-size: .9rem; margin-top: .9rem; }
+
+/* the AI search check for existing sites */
+.check { margin-top: 2.5rem; background: var(--white); border-radius: 20px; padding: 1.5rem 1.6rem; max-width: 46rem; }
+.check h3 { margin-bottom: .5rem; }
+.check p { margin: 0; color: var(--ink-2); }
+.check strong { color: var(--ink); }
+
+.fix, .who, #questions { border-top: 1px solid var(--rule); }
+
+/* questions */
+.faq { max-width: 46rem; border-top: 1px solid var(--rule); }
+.faq details { border-bottom: 1px solid var(--rule); }
+.faq summary { cursor: pointer; list-style: none; padding: 1.1rem 2.2rem 1.1rem 0; font-weight: 600; font-size: 1.1rem; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: .3rem; top: .95rem; font-size: 1.4rem; font-weight: 500; color: var(--ink-2); }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { color: var(--ink-2); padding-bottom: .6rem; }
+
+/* contact */
+.contact { border-top: 1px solid var(--rule); }
+.contact-email { font-size: clamp(1.3rem, 4.5vw, 1.8rem); font-weight: 700; word-break: break-word; }
+
+footer { padding: 2rem var(--gutter) 2.5rem; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: .95rem; text-align: left; max-width: 72rem; margin: 0 auto; }
+footer p { margin: .2rem 0; }
