@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norman Chapman and Son, plumbers in Ripon since 1946</title>
+<meta name="description" content="Bathrooms, central heating, boilers and repairs in Ripon from a family firm started in 1946. Free estimates. Call 01765 602874.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#0f1f3d; --muted:#51607c; --brand:#1b459c; --brand-ink:#fff; --line:#d8e0ef; --water:#e6eefc; --font-display:"Schibsted Grotesk",system-ui,sans-serif; --font-body:"Schibsted Grotesk",system-ui,sans-serif; --radius-small:10px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 900; letter-spacing: -0.035em; }
+  .mark { font: 800 1.2rem/1.15 var(--font-display); letter-spacing: -.02em; }
+  .mark small { display: block; font-weight: 400; color: var(--muted); font-size: var(--step--1); letter-spacing: 0; }
+  .hero { background: var(--water); overflow: hidden; }
+  .hero .wrap { padding-block: 2.4rem 0; --stack-gap: 1.2rem; }
+  .hero h1 { max-width: 12ch; }
+  .year { font: 900 clamp(8rem, 41vw, 24rem)/.74 var(--font-display); letter-spacing: -.07em; color: var(--brand); margin: 2.4rem 0 -0.02em -0.05em; max-width: none; white-space: nowrap; }
+  .leak { background: var(--brand); color: #fff; }
+  .leak h2 { color: #fff; max-width: 14ch; }
+  .leak .intro { color: #d5e1fb; }
+  .steps { counter-reset: s; list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1.3rem; }
+  @media (min-width:56rem) { .steps { grid-template-columns: 1fr 1fr; gap: 1.6rem 4rem; } }
+  .steps li { counter-increment: s; display: grid; grid-template-columns: 2.6rem 1fr; gap: .8rem; align-items: start; }
+  .steps li::before { content: counter(s); width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #fff; color: var(--brand); display: grid; place-items: center; font-weight: 900; }
+  .steps b { display: block; font-size: var(--step-1); line-height: 1.3; }
+  .steps span { color: #d5e1fb; }
+  .leak .button-primary { background: #fff; color: var(--brand); border-color: #fff; margin-top: 2rem; }
+  .bath { width: 100%; border-radius: 14px; aspect-ratio: 4/3; object-fit: cover; }
+  .people li strong { display: block; font-size: var(--step-1); }
+  .people li { color: var(--muted); } .people strong { color: var(--ink); }
+  .small { color: var(--muted); margin-top: 1.4rem; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Norman Chapman and Son. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Norman Chapman and Son<small>Plumbing and heating, Ripon</small></span></a>
+  <a class="phone" href="tel:+441765602874">01765 602874</a>
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap stack">
+    <h1>Plumbing and heating for Ripon homes</h1>
+    <p class="lede">From an outside tap to a complete heating installation, by the family firm Norman Chapman started.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441765602874">Call 01765 602874</a><a class="button button-secondary" href="mailto:info@chapmansplumbers.com?subject=Free%20estimate">Ask for a free estimate</a></div>
+    <p class="year" aria-label="Since 1946">1946</p>
+  </div></section>
+  <section class="block leak"><div class="wrap">
+    <h2>Water leaking? Do this first</h2>
+    <p class="intro">Four things to do before the plumber arrives.</p>
+    <ol class="steps">
+      <li><div><b>Turn off nearby electrics</b><span>Isolate anything close to the leak.</span></div></li>
+      <li><div><b>Turn off the stop tap, open a cold tap</b><span>With a combi boiler this also stops the hot water.</span></div></li>
+      <li><div><b>Leaking hot pipe and a cylinder?</b><span>Turn the valve on the pipe at the bottom of the cylinder fully clockwise, then open the taps.</span></div></li>
+      <li><div><b>Leak on the heating?</b><span>Turn off the boiler and the main stop tap, then call.</span></div></li>
+    </ol>
+    <a class="button button-primary" href="tel:+441765602874">Call 01765 602874</a>
+  </div></section>
+  <section class="block"><div class="wrap">
+    <h2>What we do</h2>
+    <div class="cols two">
+      <div><h3 style="margin-bottom:.7rem">Plumbing and bathrooms</h3><ul class="plain rows"><li>Bathrooms and showers, with help to plan them</li><li>Specialist repairs to Aqualisa showers</li><li>Whole house plumbing</li><li>New cylinders and tanks</li><li>Washing machines and outside taps</li></ul></div>
+      <div><h3 style="margin-bottom:.7rem">Heating</h3><ul class="plain rows"><li>Boiler changes: Worcester Bosch and Baxi installers</li><li>Up to 12 years warranty on some Worcester products</li><li>Radiators and underfloor heating</li><li>Powerflushing for clogged systems</li><li>Mains fed hot water, certified installers</li></ul></div>
+    </div>
+    <p class="small">We service gas boilers that we installed ourselves. If yours was fitted by someone else, please ring first and ask.</p>
+  </div></section>
+  <section class="block" style="background:var(--water)"><div class="wrap"><div class="cols two" style="margin-top:0;align-items:center">
+    <img class="bath" src="img/bathroom.jpg" width="666" height="500" alt="White tiled bathroom with basin and toilet">
+    <div><h2>The people who turn up</h2><ul class="plain rows people" style="margin-top:1.4rem">
+      <li><strong>Richard Chapman</strong>Managing director</li>
+      <li><strong>Liam Chapman</strong>Gas Safe registered engineer, boiler installation and servicing</li>
+      <li><strong>Neil Barlow</strong>Bathroom fitting, general plumbing and heating</li></ul>
+      <p class="small">Gas Safe no. 4783. Estimates are free.</p></div>
+  </div></div></section>
+  <section class="block"><div class="wrap"><h2>Get in touch</h2>
+    <p class="intro">We work Monday to Friday, 8.00 to 5.00. The office answers from 9.30.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441765602874">01765 602874</a></p></div><div><h3>Email</h3><p><a href="mailto:info@chapmansplumbers.com">info@chapmansplumbers.com</a></p></div><div><h3>Find us</h3><address>Unit 6 Cathedral Workshops<br>Phoenix Business Centre<br>Low Mill Road, Ripon HG4 1NS</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Phoenix+Business+Centre+Low+Mill+Road+Ripon+HG4+1NS">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Norman Chapman and Son Ltd, Ripon.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441765602874">Call now</a>
+  <a class="button button-secondary" href="mailto:info@chapmansplumbers.com?subject=Free%20estimate">Free estimate</a>
+</nav>
+</body>
+</html>

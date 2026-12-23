@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capit All Accounting, fixed-fee accountants in Weston-super-Mare</title>
+<meta name="description" content="Fixed-fee accounts, tax returns, payroll and VAT for small businesses in Weston-super-Mare and Bristol. Call 01934 517774.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#15171c; --muted:#565b66; --brand:#0d5c4b; --brand-ink:#fff; --line:#dcdfe3; --pop:#c9f0dc; --font-display:"Bricolage Grotesque",system-ui,sans-serif; --font-body:"Bricolage Grotesque",system-ui,sans-serif; --radius-small:12px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 800; letter-spacing: -0.035em; }
+  .mark { font: 800 1.35rem/1.1 var(--font-display); letter-spacing: -.03em; }
+  .mark small { display: block; font-weight: 400; font-size: var(--step--1); color: var(--muted); letter-spacing: 0; }
+  .hero { background: var(--pop); }
+  .hero .wrap { padding-block: 2.2rem 3rem; display: grid; gap: 2.4rem; } .hero .stack { --stack-gap: 1.2rem; }
+  .hero h1 { max-width: 12ch; font-size: clamp(2.6rem,1.8rem + 4vw,5rem); line-height: .98; }
+  @media (min-width:56rem) { .hero .wrap { grid-template-columns: 1.2fr 1fr; align-items: center; padding-block: 5rem; } }
+  .slip { background: #fff; padding: 1.4rem 1.3rem 2rem; font-family: "Spline Sans Mono", ui-monospace, monospace; font-size: .95rem; max-width: 25rem; width: 100%; transform: rotate(-1.4deg); clip-path: polygon(0 0,100% 0,100% calc(100% - 9px),95% 100%,90% calc(100% - 9px),85% 100%,80% calc(100% - 9px),75% 100%,70% calc(100% - 9px),65% 100%,60% calc(100% - 9px),55% 100%,50% calc(100% - 9px),45% 100%,40% calc(100% - 9px),35% 100%,30% calc(100% - 9px),25% 100%,20% calc(100% - 9px),15% 100%,10% calc(100% - 9px),5% 100%,0 calc(100% - 9px)); }
+  .slip div { display: flex; justify-content: space-between; gap: 1rem; padding: .62rem 0; border-bottom: 1px dashed #b9c0c7; } .slip div:last-child { border: 0; font-weight: 500; font-size: 1.05rem; padding-top: 1rem; }
+  .slip b { font-weight: 500; }
+  .who h3 { margin-bottom: .4rem; } .who p { color: var(--muted); }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Capit All Accounting. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Capit All Accounting<small>Weston-super-Mare and Bristol</small></span></a>
+  <a class="phone" href="tel:+441934517774">01934 517774</a>
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap"><div class="stack">
+    <h1>Small business accounts for a fixed fee</h1>
+    <p class="lede">Accountants and business advisers in Weston-super-Mare, near Bristol.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441934517774">Call 01934 517774</a><a class="button button-secondary" href="tel:+447754369567">Mobile 07754 369567</a></div>
+  </div>
+  <div class="slip" role="img" aria-label="Accounts, tax returns, management accounts, payroll and VAT returns, all for a fixed fee"><div><span>Year-end accounts</span><b>fixed</b></div><div><span>Tax returns</span><b>fixed</b></div><div><span>Management accounts</span><b>fixed</b></div><div><span>Payroll</span><b>fixed</b></div><div><span>VAT returns</span><b>fixed</b></div><div><span>Something else</span><b>just ask</b></div></div>
+  </div></section>
+  <section class="block"><div class="wrap">
+    <h2>What we take care of</h2>
+    <div class="cols two">
+      <ul class="plain rows"><li><strong>Accounts</strong> for sole traders, partnerships and limited companies</li><li><strong>Tax returns</strong>, corporate and personal</li><li><strong>Management accounts</strong> so you can see how the year is going</li></ul>
+      <ul class="plain rows"><li><strong>Payroll</strong> for your staff</li><li><strong>VAT returns</strong></li><li><strong>Something else?</strong> Many more services are fixed fee too. Ask us.</li></ul>
+    </div>
+  </div></section>
+  <section class="block" style="background:#f4f6f5"><div class="wrap"><h2>Ask Steve for your fixed fee</h2>
+    <p class="intro">Tell him what kind of business you run and what you need doing.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441934517774">01934 517774</a></p><p><a class="big" href="tel:+447754369567">07754 369567</a></p></div><div><h3>Email</h3><p><a href="mailto:steve@capitallaccounting.co.uk">steve@capitallaccounting.co.uk</a></p></div><div><h3>Find us</h3><address>38 Pollard Road<br>Weston-super-Mare<br>North Somerset BS24 7DT</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=38+Pollard+Road+Weston-super-Mare+BS24+7DT">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Capit All Accounting Ltd. Registered in England and Wales no. 7138863.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441934517774">Call now</a>
+  <a class="button button-secondary" href="mailto:steve@capitallaccounting.co.uk?subject=Fixed%20fee">Email Steve</a>
+</nav>
+</body>
+</html>
