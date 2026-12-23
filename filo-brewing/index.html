@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FILO Brewing Company, real ale from Hastings Old Town</title>
+<meta name="description" content="Six real ales brewed in a listed stable in Hastings Old Town. Firkins and pins for pubs and parties. Call 01424 420212.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Hind+Madurai:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#120d1c; --muted:#5a5366; --brand:#46346b; --brand-ink:#fff; --line:#ddd8e6; --sun:#f3d95c; --font-display:"Libre Caslon Text",Georgia,serif; --font-body:"Hind Madurai",system-ui,sans-serif; --radius-small:999px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 700; letter-spacing: -0.03em; line-height: 1.08; } h1 { font-size: clamp(2.3rem,1.6rem + 3.3vw,4.4rem); } h3 { font-weight: 700; }
+  .mark { font: 700 1.3rem/1.15 var(--font-display); } .mark small { display: block; font: 400 1rem/1.4 var(--font-body); color: var(--muted); }
+  .art { border-bottom: 10px solid #000; background: #000; overflow: hidden; } .art img { display: block; width: 100%; height: auto; max-height: 25rem; object-fit: cover; object-position: 50% 100%; }
+  @media (max-width:40rem) { .art img { width: 150%; max-width: none; margin-left: -24%; } }
+  @media (min-width:60rem) { .hero .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.2rem 4rem; align-items: end; } .hero h1 { grid-row: span 2; } }
+  .hero .wrap { padding-block: 1.8rem 3rem; --stack-gap: 1.1rem; } .hero h1 { max-width: 15ch; }
+  .bar { background: var(--sun); } .clips { list-style: none; margin: 2.2rem 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 1.1rem; } @media (min-width:60rem) { .clips { grid-template-columns: repeat(3,1fr); gap: 3rem 3.5rem; } }
+  .clip { width: min(100%,12.5rem); aspect-ratio: 3/4; margin: 0 auto 1rem; border-radius: 50%; background: linear-gradient(var(--c) 0 56%,#000 56% 82%,var(--c) 82%); border: 7px solid #000; outline: 5px solid var(--c); outline-offset: -12px; display: flex; flex-direction: column; align-items: center; text-align: center; color: #000; }
+  .clip b { font: 700 1.24rem/1.05 var(--font-display); letter-spacing: -.03em; height: 56%; display: flex; align-items: end; padding: 0 .4rem .7rem; } .clip span { color: #fff; font-weight: 600; font-size: 1rem; line-height: 1.25; height: 26%; display: grid; place-content: center; }
+  @media (min-width:60rem) { .clip b { font-size: 1.6rem; } .clip span { font-size: 1.15rem; } } .clips p { text-align: center; line-height: 1.4; }
+  .duo { display: grid; gap: 1.6rem; } @media (min-width:60rem) { .duo { grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; } } .duo img { width: 100%; max-width: 500px; border-radius: 8px; }
+  .casks { background: #1c1429; color: #fff; } .casks h2 { color: var(--sun); } .casks p { color: #d9d1e8; font-size: var(--step-1); margin-top: 1rem; max-width: 46ch; } .casks dl { margin: 1.8rem 0 0; } .casks dt { font: 700 1.7rem/1.2 var(--font-display); } .casks dd { margin: 0 0 1.1rem; color: #d9d1e8; } .casks .button-primary { background: var(--sun); color: #120d1c; border-color: var(--sun); }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for FILO Brewing Company. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">FILO Brewing Company<small>Hastings Old Town</small></span></a>
+  <a class="phone" href="tel:+441424420212">01424 420212</a>
+</header>
+<main id="top">
+
+  <div class="art"><img src="img/banner.jpg" width="1500" height="367" alt="FILO artwork: a black cat walking past the Old Town Brewery and the churches of Hastings, from sunrise to moonlight"></div>
+  <section class="hero"><div class="wrap stack">
+    <h1>Real ale from a stable in Hastings Old Town</h1>
+    <p class="lede">Six regular beers, brewed by Mike Bigg and family, who have been brewing in Hastings since 1988.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441424420212">Call 01424 420212</a><a class="button button-secondary" href="mailto:info@filobrewing.co.uk?subject=Cask%20order">Order a cask</a></div>
+  </div></section>
+  <section class="block bar"><div class="wrap"><h2>The beers</h2>
+    <ul class="clips"><li><div class="clip" style="--c:#7fc866"><b>Crofters</b><span>Best bitter<br>ABV 3.8%</span></div><p>Amber and nutty, with Fuggles and Goldings.</p></li><li><div class="clip" style="--c:#ffe11f"><b>Gold</b><span>Premium ale<br>ABV 4.8%</span></div><p>Smooth, with a hint of elderflower.</p></li><li><div class="clip" style="--c:#a98ad0"><b>Churches</b><span>Pale ale<br>ABV 4.2%</span></div><p>Hoppy and spicy, brewed with Amarillo.</p></li><li><div class="clip" style="--c:#f39a3c"><b>Old Town Tom</b><span>Craft beer<br>ABV 4.5%</span></div><p>Light, with organic ginger and lemon.</p></li><li><div class="clip" style="--c:#ef5f78"><b>Cardinal</b><span>Sussex porter<br>ABV 4.6%</span></div><p>Black, with chocolate malt and roasted barley.</p></li><li><div class="clip" style="--c:#e58ac0"><b>Mike's Mild</b><span>Mild<br>ABV 3.4%</span></div><p>Dark chocolate flavours from the malt.</p></li></ul>
+  </div></section>
+  <section class="block"><div class="wrap duo"><img src="img/brewery.jpg" width="500" height="366" alt="The brewery: a brick and stone stable with green doors and a tiled roof"><div><h2>From milk tanks to a listed stable</h2><p class="intro">The first brewery was four converted milk pasteurising tanks. In 2011 we moved up the road to a grade II listed stable at Torfield Cottage, with a cold store of its own.</p></div></div></section>
+  <section class="block casks"><div class="wrap"><h2>Take a cask</h2><p>We supply the cask ale market. Every beer spends at least ten days in its cask before it is ready.</p>
+    <dl><dt>Firkin</dt><dd>72 pints</dd><dt>Pin</dt><dd>36 pints</dd></dl><a class="button button-primary" href="tel:+441424420212">Call to order: 01424 420212</a>
+  </div></section>
+  <section class="block"><div class="wrap"><h2>Find the brewery</h2><p class="intro">Fancy a pint now? Our beers are on at the First In Last Out, High Street, Hastings Old Town.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441424420212">01424 420212</a></p></div><div><h3>Email</h3><p><a href="mailto:info@filobrewing.co.uk">info@filobrewing.co.uk</a></p></div><div><h3>Find us</h3><address>Old Town Brewery, Torfield Cottage<br>Old London Road<br>Hastings TN34 3HA</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Torfield+Cottage+Old+London+Road+Hastings+TN34+3HA">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>The FILO Brewing Company Ltd, Old Town Brewery, Torfield Cottage, Old London Road, Hastings TN34 3HA. Please drink responsibly.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441424420212">Call now</a>
+  <a class="button button-secondary" href="mailto:info@filobrewing.co.uk?subject=Cask%20order">Order a cask</a>
+</nav>
+</body>
+</html>

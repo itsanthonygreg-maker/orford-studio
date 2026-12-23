@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emanuel Whittaker, builders and joiners in Oldham since 1837</title>
+<meta name="description" content="Construction, refurbishment and joinery for councils and social landlords across the North West, from Oldham since 1837. Call 0161 624 6222.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@600;800;900&family=Cabin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#14211a; --muted:#54625a; --brand:#0d5a2b; --brand-ink:#fff; --line:#d6ded8; --gold:#e6b93a; --font-display:"Vollkorn",Georgia,serif; --font-body:"Cabin",system-ui,sans-serif; --radius-small:4px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 900; letter-spacing: -0.02em; font-variant-numeric: lining-nums; } h3 { font-weight: 800; } h1 { font-size: clamp(2.5rem,1.6rem + 4vw,5.1rem); line-height: 1; }
+  .mark { font: 900 1.45rem/1.1 var(--font-display); color: var(--brand); } .mark small { display: block; font: 400 1rem/1.35 var(--font-body); color: var(--muted); font-variant-numeric: lining-nums; }
+  .swap { position: relative; height: clamp(250px,29vw,440px); overflow: hidden; background: var(--brand); --at: 58%; }
+  .swap img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .swap .now { object-position: 40% 50%; clip-path: inset(0 0 0 var(--at)); } .swap .then { object-position: 38% 50%; }
+  .swap i { position: absolute; top: 0; bottom: 0; left: var(--at); width: 4px; margin-left: -2px; background: var(--gold); pointer-events: none; }
+  .swap i::after { content: ""; position: absolute; top: 50%; left: 50%; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46' fill='none' stroke='%2314211a' stroke-width='3'%3E%3Cpath d='M18 15l-8 8 8 8M28 15l8 8-8 8'/%3E%3C/svg%3E"); }
+  .swap input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; } .swap input:focus-visible ~ i { outline: 3px solid #fff; }
+  .swapnote { display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); padding-top: .7rem; }
+  .hero .wrap { padding-block: 1.6rem 3rem; --stack-gap: 1.1rem; } .hero h1 { max-width: 15ch; } @media (min-width:60rem) { .hero .wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1.2rem 4rem; align-items: end; } .hero h1 { grid-row: span 2; font-size: 4.2rem; } }
+  .firm { background: var(--brand); color: #fff; } .firm h2 { color: #fff; max-width: 18ch; } .firm p { color: #d6ebdd; font-size: var(--step-1); max-width: 48ch; margin-top: 1rem; } .firm img { width: 100%; margin-top: 2.2rem; border-radius: 4px; }
+  .hist { list-style: none; padding: 0; margin: 2rem 0 0; } .hist li { display: grid; grid-template-columns: 4.8rem 1fr; gap: 1rem; border-top: 1px solid var(--line); padding: .95rem 0; } .hist b { font: 900 1.7rem/1.1 var(--font-display); color: var(--brand); font-variant-numeric: lining-nums; }
+  .certs { color: var(--muted); margin-top: 1.8rem; max-width: 62ch; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Emanuel Whittaker. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Emanuel Whittaker<small>Oldham, since 1837</small></span></a>
+  <a class="phone" href="tel:+441616246222">0161 624 6222</a>
+</header>
+<main id="top">
+
+  <div class="swap"><img class="then" src="img/factory.jpg" width="940" height="324" alt="Joiners in aprons at their benches in the old Emanuel Whittaker workshop"><img class="now" src="img/scaffold.jpg" width="940" height="324" alt="Builders in hard hats on scaffolding along a stone terrace">
+    <input type="range" min="4" max="96" value="58" aria-label="Slide between the old workshop and a site" oninput="this.parentNode.style.setProperty('--at',this.value+'%')"><i></i></div>
+  <div class="wrap swapnote"><span>The old workshop</span><span>Out on site</span></div>
+  <section class="hero"><div class="wrap stack">
+    <h1>Builders and joiners to the North West since 1837</h1>
+    <p class="lede">Construction, refurbishment and joinery for local authorities and social landlords, from the same Oldham site we started on.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441616246222">Call 0161 624 6222</a><a class="button button-secondary" href="mailto:mail@emanuel-whittaker.co.uk?subject=Project%20enquiry">Ask about a project</a></div>
+  </div></section>
+  <section class="block" style="border-top:1px solid var(--line)"><div class="wrap">
+    <h2>What we take on</h2>
+    <div class="cols three">
+      <div><h3>Social housing</h3><p style="margin-top:.4rem">Refurbishment and regeneration for local authorities and social landlords.</p></div>
+      <div><h3>Public buildings</h3><p style="margin-top:.4rem">Construction and conversion, alongside private sector renewal.</p></div>
+      <div><h3>Our own joinery</h3><p style="margin-top:.4rem">We still run an active joinery manufacturing division.</p></div>
+    </div>
+  </div></section>
+  <section class="block firm"><div class="wrap">
+    <h2>Someone your residents can ring by name</h2>
+    <p>Every project gets its own Resident Liaison Officer, who stays with each customer from the first introduction to handover.</p>
+    <img src="img/team.jpg" width="940" height="324" alt="The Emanuel Whittaker team gathered outside behind large green numbers reading 175">
+    <p>More than 100 people are directly employed here.</p>
+  </div></section>
+  <section class="block"><div class="wrap"><h2>A long time in Oldham</h2>
+    <ol class="hist"><li><b>1837</b><span>Emanuel Whittaker sets up the company on its present site.</span></li><li><b>1849</b><span>Emanuel is the first person in Oldham with steam-powered sawing and woodworking machinery.</span></li><li><b>1853</b><span>The first contract to build a cotton mill.</span></li><li><b>1873</b><span>The founder becomes Mayor of Oldham.</span></li><li><b>2004</b><span>The family sells to Clive Newton and John Gallagher, who both joined the firm from school.</span></li></ol>
+    <p class="certs">Accredited by CHAS, Constructionline Gold and FENSA, and certified to ISO 9001:2015 and ISO 14001:2015.</p>
+  </div></section>
+  <section class="block" style="background:#eff4f0"><div class="wrap"><h2>Talk to us</h2>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441616246222">0161 624 6222</a></p></div><div><h3>Email</h3><p><a href="mailto:mail@emanuel-whittaker.co.uk">mail@emanuel-whittaker.co.uk</a></p></div><div><h3>Find us</h3><address>Rochdale Road<br>Oldham OL1 2LW</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Emanuel+Whittaker+Rochdale+Road+Oldham+OL1+2LW">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Emanuel Whittaker Ltd, Rochdale Road, Oldham OL1 2LW.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441616246222">Call now</a>
+  <a class="button button-secondary" href="mailto:mail@emanuel-whittaker.co.uk?subject=Project%20enquiry">Email us</a>
+</nav>
+</body>
+</html>

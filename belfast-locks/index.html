@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belfast Locks, your local 24 hour locksmith</title>
+<meta name="description" content="Locked out, lost keys or a broken lock in Belfast, Bangor, Lisburn or nearby? 24 hour locksmith. Call 028 9042 1500.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#000; --muted:#4d4d45; --brand:#000; --brand-ink:#ffe54a; --line:#dedccb; --yellow:#ffe54a; --font-display:"Onest",system-ui,sans-serif; --font-body:"Onest",system-ui,sans-serif; --radius-small:8px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 900; letter-spacing: -0.04em; line-height: 1; } h3 { font-weight: 800; }
+  .mark { font: 400 1.5rem/1 var(--font-display); letter-spacing: -.03em; } .mark b { font-weight: 900; } .mark small { display: block; font: 400 1rem/1.5 var(--font-body); letter-spacing: 0; color: var(--muted); }
+  .topbar { background: var(--paper); }
+  .hero { background: var(--yellow); overflow: hidden; } .hero .wrap { padding-top: 1.8rem; display: grid; gap: 1.6rem; }
+  .hero h1 { font-size: clamp(2.6rem,1.7rem + 4.2vw,5.4rem); max-width: 9ch; } .hero p { font-size: var(--step-1); max-width: 30ch; margin-top: .9rem; }
+  .key { position: relative; width: min(78vw,24rem); margin: 0 auto; padding-bottom: 7.5rem; } .key::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 58%; height: 11.5rem; transform: translateX(-50%); background: #000; clip-path: polygon(30% 0,70% 0,100% 100%,0 100%); }
+  .key a { position: relative; z-index: 1; display: grid; place-content: center; text-align: center; aspect-ratio: 1; border-radius: 50%; background: #000; color: var(--yellow); text-decoration: none; }
+  .key span { font-size: 1.15rem; color: #fff; } .key strong { font: 900 clamp(2.7rem,13vw,4.3rem)/.98 var(--font-display); letter-spacing: -.045em; margin: .4rem 0; } .key a:focus-visible { outline: 4px solid #000; outline-offset: 5px; }
+  @media (min-width:60rem) { .hero .wrap { grid-template-columns: 1fr 1fr; align-items: center; padding-top: 2.6rem; } }
+  .fix { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: 1.8rem 0 0; padding: 0; list-style: none; } @media (min-width:60rem) { .fix { grid-template-columns: repeat(4,1fr); gap: 1rem; } } .fix li { background: #f4f2e2; border-radius: 8px; padding: 1.1rem 1rem; font-weight: 800; font-size: 1.15rem; line-height: 1.2; min-height: 6rem; display: flex; align-items: end; }
+  .towns { background: #000; color: #fff; } .towns h2 { color: var(--yellow); } .towns p.list { font: 800 clamp(1.6rem,1.2rem + 2vw,3rem)/1.25 var(--font-display); letter-spacing: -.03em; margin-top: 1.4rem; max-width: 24ch; }
+  .towns .intro { color: #d5d3c4; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Belfast Locks. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Belfast <b>Locks</b><small>Your local 24 hour locksmith</small></span></a>
+  <a class="phone" href="tel:+442890421500">028 9042 1500</a>
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap">
+    <div><h1>Locked out? Call any time</h1><p>Day or night, across Belfast, Lisburn, Bangor and the towns around them.</p></div>
+    <div class="key"><a href="tel:+442890421500"><span>Tap to call</span><strong>028<br>9042<br>1500</strong><span>24 hours</span></a></div>
+  </div></section>
+  <section class="block"><div class="wrap"><h2>What has happened?</h2>
+    <ul class="fix"><li>Lost keys</li><li>Broken key</li><li>Locked out of the car</li><li>uPVC door lock</li><li>Lock needs repair</li><li>New locks</li><li>Locks rekeyed</li><li>Master keying</li></ul>
+  </div></section>
+  <section class="block towns"><div class="wrap"><h2>One number for every town</h2>
+    <p class="list">Belfast, Lisburn, Bangor, Carryduff, Ballymena, Carrickfergus, Dundonald, Downpatrick, Newtownards and Glengormley</p>
+  </div></section>
+  <section class="block"><div class="wrap"><div class="cols two" style="margin-top:0"><div><h2>Stop the lock being snapped</h2><p class="intro">We are a distributor of Mul-T-Lock break secure cylinders.</p></div><div><h3>Lock brands we work with</h3><ul class="plain rows" style="margin-top:.8rem"><li>Chubb</li><li>ERA</li><li>Union</li></ul></div></div></div></section>
+  <section class="block" style="background:#f4f2e2"><div class="wrap"><h2>Based in Holywood</h2>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+442890421500">028 9042 1500</a></p></div><div><h3>Email</h3><p><a href="mailto:info@belfastlocks.com">info@belfastlocks.com</a></p></div><div><h3>Find us</h3><address>92b Bangor Road<br>Holywood<br>Co. Down BT18 0LR</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Belfast+Locks+92b+Bangor+Road+Holywood+BT18+0LR">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Belfast Locks Ltd, 92b Bangor Road, Holywood, Co. Down BT18 0LR.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+442890421500">Call now</a>
+  <a class="button button-secondary" href="mailto:info@belfastlocks.com?subject=Locksmith%20enquiry">Email us</a>
+</nav>
+</body>
+</html>

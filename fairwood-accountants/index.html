@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fairwood Accountants, chartered accountants on Hagley Road, Birmingham</title>
+<meta name="description" content="Chartered accountants and registered auditors on Hagley Road, Birmingham. Accounts, tax, payroll and VAT. Free first consultation. Call 0121 238 5338.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#0c1330; --muted:#525b7a; --brand:#1322c4; --brand-ink:#fff; --line:#d9ddf0; --sky:#eceefc; --font-display:"Golos Text",system-ui,sans-serif; --font-body:"Golos Text",system-ui,sans-serif; --radius-small:10px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 800; letter-spacing: -0.035em; } h3 { font-weight: 800; }
+  .mark { display: inline-flex; align-items: center; gap: .6rem; font: 800 1.25rem/1 var(--font-display); letter-spacing: -.02em; }
+  .mark b { background: var(--brand); color: #fff; font-weight: 900; padding: .45rem .5rem; font-size: 1.15rem; letter-spacing: -.06em; }
+  .hero .wrap { padding-block: 1.6rem 3rem; display: grid; gap: 2.4rem; }
+  .hero .stack { --stack-gap: 1.2rem; } .hero h1 { max-width: 11ch; font-size: clamp(2.7rem,1.7rem + 4.6vw,5.6rem); line-height: .98; }
+  @media (min-width:60rem) { .hero .wrap { grid-template-columns: 1.15fr .85fr; align-items: end; gap: 4rem; padding-block: 3.5rem 5rem; } }
+  .chat { display: grid; gap: .55rem; justify-items: end; margin: 0; padding: 0; list-style: none; }
+  .chat li { background: var(--brand); color: #fff; padding: .75rem 1.05rem; border-radius: 20px 20px 5px 20px; max-width: 17rem; line-height: 1.35; }
+  .chat .wait { background: none; color: var(--muted); padding: .1rem .3rem .5rem; font-size: 1rem; }
+  .chat .us { justify-self: start; background: var(--sky); color: var(--ink); border-radius: 20px 20px 20px 5px; }
+  .chat .us strong { color: var(--brand); }
+  .audit { background: var(--brand); color: #fff; } .audit h2 { color: #fff; max-width: 16ch; } .audit p { color: #d9ddff; font-size: var(--step-1); margin-top: 1rem; max-width: 42ch; }
+  .group h3 { font-size: var(--step-2); margin-bottom: .7rem; letter-spacing: -.02em; }
+  .who { background: var(--sky); } .who h2 { max-width: 18ch; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Fairwood Accountants. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark"><b>FW</b>Fairwood</span></a>
+  <a class="phone" href="tel:+441212385338">0121 238 5338</a>
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap"><div class="stack">
+    <h1>Always having to chase your accountant?</h1>
+    <p class="lede">Fairwood is a firm of chartered accountants on Hagley Road, Birmingham. We aim to answer quickly, and your first consultation is free.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441212385338">Call 0121 238 5338</a><a class="button button-secondary" href="mailto:info@fairwoodaccountants.co.uk?subject=Free%20consultation">Book a free consultation</a></div>
+  </div>
+  <ul class="chat" aria-hidden="true"><li>Hi, any news on my accounts?</li><li class="wait">No reply</li><li>Did you get my last email?</li><li class="wait">No reply</li><li class="us">You should not have to ask twice. <strong>Ring us instead.</strong></li></ul>
+  </div></section>
+  <section class="block" style="border-top:1px solid var(--line)"><div class="wrap">
+    <h2>What we take off your hands</h2>
+    <div class="cols three group">
+      <div><h3>Day to day</h3><ul class="plain rows"><li>Bookkeeping, at your office or ours</li><li>Payroll</li><li>VAT</li><li>Company secretarial</li></ul></div>
+      <div><h3>Every year</h3><ul class="plain rows"><li>Company accounts</li><li>Corporate tax planning</li><li>Personal tax returns</li><li>Trusts</li></ul></div>
+      <div><h3>Starting and growing</h3><ul class="plain rows"><li>Business start-up</li><li>Business planning</li><li>Corporate finance</li><li>General business advice</li></ul></div>
+    </div>
+  </div></section>
+  <section class="block audit"><div class="wrap">
+    <h2>Need a statutory audit?</h2>
+    <p>We are registered statutory auditors, and we carry out audits for companies and other bodies that need a statutory audit report.</p>
+  </div></section>
+  <section class="block who"><div class="wrap">
+    <h2>Set up in 2013 by Waqas Sabwani, who came from PwC</h2>
+    <p class="intro">Waqas is a chartered and a chartered certified accountant (FCCA, ACA). Waqas advises everyone from small start-ups to companies turning over millions.</p>
+    <div class="cols two"><div><h3>Regulated by both bodies</h3><p>The Institute of Chartered Accountants (ICAEW) and the Association of Chartered Certified Accountants (ACCA).</p></div>
+    <div><h3>In it for the long run</h3><p>"We stick with our clients through thick and thin."</p></div></div>
+  </div></section>
+  <section class="block"><div class="wrap"><h2>Your first meeting is free</h2>
+    <p class="intro">Visitors can use our own private car park.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441212385338">0121 238 5338</a></p></div><div><h3>Email</h3><p><a href="mailto:info@fairwoodaccountants.co.uk">info@fairwoodaccountants.co.uk</a></p></div><div><h3>Find us</h3><address>517A Hagley Road<br>Birmingham B66 4AX</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=517A+Hagley+Road+Birmingham+B66+4AX">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Fairwood is a trading name of Fairwood Accountants Limited, registered in England and Wales no. 09963527.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441212385338">Call now</a>
+  <a class="button button-secondary" href="mailto:info@fairwoodaccountants.co.uk?subject=Free%20consultation">Email us</a>
+</nav>
+</body>
+</html>

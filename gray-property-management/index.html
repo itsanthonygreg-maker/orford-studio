@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gray Property Management, block management in Hampshire</title>
+<meta name="description" content="Family run block management for flats around Portsmouth, Fareham, Petersfield, Waterlooville and Havant. Call 023 9259 7567.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gantari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#2b2d30; --muted:#62666b; --brand:#a81c1c; --brand-ink:#fff; --line:#dfe1e3; --fog:#f1f2f3; --font-display:"Gantari",system-ui,sans-serif; --font-body:"Gantari",system-ui,sans-serif; --radius-small:4px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 600; letter-spacing: -0.035em; } h3 { font-weight: 700; font-size: var(--step-1); } h1 { font-size: clamp(2.4rem,1.7rem + 3.2vw,4.5rem); line-height: 1.04; }
+  .mark { display: flex; align-items: center; gap: .6rem; font: 600 1.35rem/1.1 var(--font-display); } .mark svg { width: 44px; height: 44px; flex: none; } .mark small { display: block; font: 400 1rem/1.3 var(--font-body); color: var(--brand); }
+  .hero .wrap { padding-block: 1.6rem 2.8rem; --stack-gap: 1.1rem; } .hero h1 { max-width: 14ch; } @media (min-width:60rem) { .lead { display: grid; grid-template-columns: 1fr 1fr; } .lead .hero { align-self: start; } .lead .hero .wrap { width: 100%; margin: 0; padding: 3rem 3rem 3rem calc((100vw - min(100vw - 2*var(--gutter), 72rem))/2); } .lead h1 { font-size: 3.7rem; } }
+  .site { background: var(--fog); padding-top: clamp(2.5rem,6vw,5rem); overflow: hidden; } .site .wrap > p { color: var(--muted); font-size: var(--step-1); max-width: 40ch; margin-top: .8rem; }
+  .house { position: relative; width: min(100% - 2*var(--gutter), 44rem); margin: 2.2rem auto 0; } .house svg { display: block; width: 100%; height: auto; }
+  .house ul { list-style: none; margin: -1px 0 0; padding: 0; border-inline: 5px solid var(--brand); background: #fff; } .house li { display: grid; grid-template-columns: 42px 1fr; gap: 1.1rem; padding: 1.25rem 1.1rem; border-top: 1px solid var(--line); } .house li:first-child { border-top: 0; } .house li p { color: var(--muted); margin-top: .15rem; }
+  .house i { width: 42px; height: 54px; border: 3px solid #9b9fa4; background: linear-gradient(#9b9fa4,#9b9fa4) 50% 0/3px 100% no-repeat, linear-gradient(#9b9fa4,#9b9fa4) 0 42%/100% 3px no-repeat, #e9f1f5; } .house li:last-child i { height: 64px; border-color: var(--brand); background: radial-gradient(circle at 78% 55%,#fff 0 3px,transparent 4px), var(--brand); }
+  .ground { height: 5px; background: var(--brand); } @media (min-width:60rem) { .house li { padding: 1.5rem 2rem; } }
+  .fam img { width: 100%; max-width: 300px; border-radius: 4px; } .fam { align-items: center; }
+  .where { background: var(--brand); color: #fff; } .where h2 { color: #fff; } .where p { font: 500 clamp(1.3rem,1.1rem + 1.1vw,2rem)/1.4 var(--font-display); margin-top: 1.1rem; max-width: 36ch; color: #fbe4e4; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Gray Property Management. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark"><svg viewBox="0 0 44 44" fill="none" stroke="#a81c1c" stroke-width="3" aria-hidden="true"><path d="M34 14L21 4 5 16v22h36"/></svg><span>Gray<small>property management</small></span></span></a>
+  <a class="phone" href="tel:+442392597567">023 9259 7567</a>
+</header>
+<main id="top">
+
+  <div class="lead"><section class="hero"><div class="wrap stack">
+    <h1>Your block of flats, properly looked after</h1>
+    <p class="lede">Full block management in Hampshire for freeholders, management companies and residents' associations.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+442392597567">Call 023 9259 7567</a><a class="button button-secondary" href="mailto:info@gray-property-management.co.uk?subject=Block%20management%20enquiry">Tell us about your block</a></div>
+  </div></section>
+  <section class="site"><div class="wrap"><h2>What we look after</h2><p>From the roof line down to the front door.</p></div>
+    <div class="house"><svg viewBox="0 0 600 120" aria-hidden="true"><path d="M2.5 120V96L300 6l297.500 90v24" fill="#fff" stroke="#a81c1c" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
+    <ul><li><i aria-hidden="true"></i><div><h3>Service charges</h3><p>Budgets set, charges collected, spending checked against the budget.</p></div></li><li><i aria-hidden="true"></i><div><h3>Accounts</h3><p>Day to day bookkeeping, and yearly maintenance accounts sent to everyone.</p></div></li><li><i aria-hidden="true"></i><div><h3>Meetings</h3><p>AGMs and directors’ meetings arranged, with minutes taken.</p></div></li><li><i aria-hidden="true"></i><div><h3>Insurance</h3><p>Administration of the block policy and of any claims.</p></div></li><li><i aria-hidden="true"></i><div><h3>Communal areas</h3><p>Managed and maintained, with provision for safety and security.</p></div></li></ul></div><div class="ground"></div></section></div>
+  <section class="block"><div class="wrap"><div class="cols two fam" style="margin-top:0"><div><h2>A family firm, tied to nobody</h2><p class="intro">We are completely independent. No larger company, estate agency or letting chain stands behind us.</p><p style="margin-top:1rem">The principal owner is Jay Shams, consulted by Margaret Gray and Robert David Gray. Regulated by RICS.</p></div><img src="img/block.jpg" width="230" height="218" alt="A modern brick and render block of flats with balconies and gardens"></div></div></section>
+  <section class="block where"><div class="wrap"><h2>Within 20 miles of Clanfield</h2><p>Waterlooville, Horndean, Hayling Island, Emsworth, Chichester, Southbourne, Fareham, Portsmouth, Southsea, Cosham, Farlington, Drayton, Havant and Petersfield.</p></div></section>
+  <section class="block"><div class="wrap"><h2>Thinking of changing managing agent?</h2><p class="intro">Call and tell us how many flats you have and what is not working.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+442392597567">023 9259 7567</a></p></div><div><h3>Email</h3><p><a href="mailto:info@gray-property-management.co.uk">info@gray-property-management.co.uk</a></p></div><div><h3>Find us</h3><address>Clanfield<br>Hampshire</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Clanfield+Hampshire">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Gray Property Management Ltd, Clanfield, Hampshire.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+442392597567">Call now</a>
+  <a class="button button-secondary" href="mailto:info@gray-property-management.co.uk?subject=Block%20management%20enquiry">Email us</a>
+</nav>
+</body>
+</html>

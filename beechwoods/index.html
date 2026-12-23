@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beechwoods garden centre and landscaping supplies, Laurencekirk</title>
+<meta name="description" content="Garden centre, coffee shop, Rolawn turf, topsoil and bark just off the A90 near Laurencekirk. Open seven days. Call 01561 321139.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&family=Hind:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#17251a; --muted:#53624f; --brand:#0c5f2a; --brand-ink:#fff; --line:#d9e2cf; --leaf:#e9f1d3; --plum:#7a1c60; --font-display:"Gabarito",system-ui,sans-serif; --font-body:"Hind",system-ui,sans-serif; --radius-small:12px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.02; } h3 { font-weight: 700; font-size: var(--step-1); } h1 { font-size: clamp(2.6rem,1.8rem + 3.8vw,5rem); }
+  .mark { font: 800 1.7rem/1 var(--font-display); color: var(--brand); } .mark small { display: block; font: 400 1rem/1.4 var(--font-body); color: var(--muted); }
+  .hero { background: var(--brand); color: #fff; } .hero > img { display: block; width: 100%; height: clamp(150px,40vw,190px); object-fit: cover; } .hero .wrap { padding-block: 1.8rem 2.6rem; --stack-gap: 1.1rem; } .hero .lede { color: #dcebd2; } .hero .button-primary { background: #d6e35a; color: #17251a; border-color: #d6e35a; } .hero .button-secondary { color: #fff; border-color: #8dbd98; }
+  @media (min-width:60rem) { .hero { display: grid; grid-template-columns: 1.25fr 1fr; } .hero > img { order: 2; height: 100%; min-height: 480px; } .hero .wrap { padding-inline: calc((100vw - min(100vw - 2*var(--gutter), 72rem))/2) 3rem; width: 100%; margin: 0; align-self: center; } }
+  .open { display: grid; gap: 1.6rem; } @media (min-width:60rem) { .open { grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; } }
+  .sum { background: var(--leaf); } .calc { display: grid; gap: 1.2rem; margin-top: 1.8rem; } .calc label { font-weight: 700; display: grid; gap: .4rem; } .calc input,.calc select { font: 500 1.3rem/1 var(--font-body); min-height: 56px; border: 2px solid var(--brand); border-radius: 12px; padding: .5rem .9rem; background: #fff; color: var(--ink); width: 100%; }
+  .calc output { display: block; font: 800 clamp(3rem,2rem + 5vw,5rem)/1 var(--font-display); color: var(--plum); } .answer p { margin-top: .5rem; color: var(--muted); } @media (min-width:60rem) { .calc { grid-template-columns: 1fr 1fr 1.3fr; gap: 2rem; align-items: end; } }
+  .stock { display: grid; gap: 1.6rem; margin-top: 2rem; } @media (min-width:48rem) { .stock { grid-template-columns: repeat(3,1fr); } } .stock img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; margin-bottom: .7rem; } .stock p { color: var(--muted); margin-top: .2rem; }
+  .trade { background: var(--plum); color: #fff; } .trade h2 { color: #fff; } .trade p { color: #f3dcea; font-size: var(--step-1); max-width: 50ch; margin-top: 1rem; } .trade blockquote { margin: 1.8rem 0 0; } .trade cite { font-style: normal; color: #f3dcea; display: block; margin-top: .6rem; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Beechwoods. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Beechwoods<small>Garden centre, Laurencekirk</small></span></a>
+  <a class="phone" href="tel:+441561321139">01561 321139</a>
+</header>
+<main id="top">
+
+  <section class="hero"><img src="img/tools.jpg" width="480" height="215" alt="A Beechwoods landscaper laying new turf beside a planted border"><div class="wrap stack">
+    <h1>Turf, topsoil, plants and a good coffee</h1>
+    <p class="lede">Garden centre and landscaping supplies just off the A90 near Laurencekirk. Open seven days.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441561321139">Call 01561 321139</a><a class="button button-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Beechwood+Garden+Centre+Upper+Powburn+Fordoun+Laurencekirk+AB30+1NJ">Get directions</a></div>
+  </div></section>
+  <section class="block sum"><div class="wrap"><h2>How many bulk bags do I need?</h2>
+    <p class="intro">Our topsoil, lawn dressing and bark come in 0.73 cubic metre bags.</p>
+    <form class="calc" onsubmit="return false"><label>Area to cover, in square metres<input id="area" type="number" inputmode="decimal" min="1" max="5000" value="20"></label><label>How deep<select id="deep"><option value="0.05">5 cm, a mulch of bark</option><option value="0.1">10 cm</option><option value="0.15" selected>15 cm, a bed for new turf</option><option value="0.3">30 cm, a new border</option></select></label>
+    <div class="answer" aria-live="polite"><output id="bags" for="area deep">5 bags</output><p>A guide only. Call us and we will check it with you.</p></div></form>
+  </div></section>
+  <section class="block"><div class="wrap"><h2>In the garden centre</h2>
+    <div class="stock"><div><img src="img/plants-row.jpg" width="480" height="132" alt="Shrubs and grasses in pots on the plant benches"><h3>Plants, shrubs and trees</h3><p>Hanging baskets, feed, seed and lawn treatments too.</p></div><div><img src="img/products2.jpg" width="478" height="250" alt="Inside the shop, with tools and garden sundries on the shelves"><h3>Tools and garden shop</h3><p>Ornaments, bird feeders, solar lights, patio sets and log baskets.</p></div><div><img src="img/showhome.jpg" width="478" height="287" alt="New turf, paving and planting outside a show home"><h3>Rolawn turf and soils</h3><p>With decorative stone, slate and play grade bark.</p></div></div>
+  </div></section>
+  <section class="block" style="background:var(--leaf)"><div class="wrap open"><div><h2>Open seven days</h2><p class="intro">Have a browse, then come along to our coffee shop for a freshly brewed cup.</p></div><table class="hours"><tr><th scope="row">Monday to Saturday</th><td>9am to 5pm</td></tr><tr><th scope="row">Sunday</th><td>10am to 4pm</td></tr></table></div></section>
+  <section class="block trade"><div class="wrap"><h2>Landscaping for housebuilders</h2><p>Show homes, site clearance, water retention basins and civil engineering since 1998. We are not able to quote for private gardens at the moment.</p>
+    <blockquote><p>"Their high quality of work and can-do attitude makes working with them a real pleasure."</p><cite>Mike Cowie, Sales Director, Stewart Milne Homes</cite></blockquote></div></section>
+  <section class="block"><div class="wrap"><h2>Find us off the A90</h2>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441561321139">01561 321139</a></p></div><div><h3>Email</h3><p><a href="mailto:info@beechwoods.co.uk">info@beechwoods.co.uk</a></p></div><div><h3>Find us</h3><address>Upper Powburn, Fordoun<br>Laurencekirk AB30 1NJ</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Beechwood+Garden+Centre+Upper+Powburn+Fordoun+Laurencekirk+AB30+1NJ">Open in Maps</a></p></div></div>
+  </div></section>
+  <script>(function(){var a=document.getElementById('area'),d=document.getElementById('deep'),o=document.getElementById('bags');function f(){var n=Math.ceil(a.value*d.value/0.73-1e-9);o.textContent=n>0?n+(n===1?' bag':' bags'):'Add an area'}a.oninput=d.onchange=f;f()})()</script>
+</main>
+<footer class="wrap site-footer"><p>Beechwood Services Ltd, Upper Powburn, Fordoun, Laurencekirk AB30 1NJ.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441561321139">Call now</a>
+  <a class="button button-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Beechwood+Garden+Centre+Upper+Powburn+Fordoun+Laurencekirk+AB30+1NJ">Directions</a>
+</nav>
+</body>
+</html>

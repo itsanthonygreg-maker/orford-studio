@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M. Hall Associates, stainless steel and aluminium fabrication in Cwmbran</title>
+<meta name="description" content="Staircases, railings, gates, balustrades and commercial kitchens in stainless steel and aluminium. Made in Cwmbran since 2004. Call 01633 860043.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#192127; --muted:#54616a; --brand:#2f3f96; --brand-ink:#fff; --line:#d3dadf; --steel:#dfe5e9; --font-display:"Barlow Condensed",system-ui,sans-serif; --font-body:"Barlow",system-ui,sans-serif; --radius-small:3px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 700; letter-spacing: -0.01em; line-height: 1; } h3 { font-weight: 700; font-size: 1.5rem; } h1 { font-size: clamp(2.8rem,1.8rem + 4.4vw,5.6rem); } h2 { font-size: clamp(2.2rem,1.7rem + 2vw,3.6rem); }
+  .mark { font: 700 1.6rem/1 var(--font-display); } .mark small { display: block; font: 400 1rem/1.4 var(--font-body); color: var(--muted); }
+  .hero { background: linear-gradient(180deg,#c9d2d8,var(--steel) 55%); } .stair { display: block; width: 100%; height: clamp(230px,58vw,420px); }
+  .hero .wrap { padding-block: 1.6rem 2.8rem; --stack-gap: 1.1rem; }
+  @media (min-width:60rem) { .hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; background: linear-gradient(90deg,var(--steel) 35%,#c3cdd3); } .hero .wrap { order: -1; padding-inline: calc((100vw - min(100vw - 2*var(--gutter), 72rem))/2) 2rem; width: 100%; margin: 0; } .stair { height: 640px; } .hero h1 { font-size: 4.4rem; } }
+  .kit { display: grid; gap: 0 4rem; margin-top: 2rem; } @media (min-width:60rem) { .kit { grid-template-columns: 1fr 1fr; } } .kit div { border-top: 3px solid var(--steel); padding: 1rem 0 1.2rem; } .kit p { color: var(--muted); margin-top: .2rem; }
+  .done { background: #1f2a31; color: #fff; } .done h2 { color: #fff; } .done ul { list-style: none; margin: 1.8rem 0 0; padding: 0; } .done li { padding: 1rem 0; border-top: 1px solid #45535c; } .done li b { display: block; font: 700 1.6rem/1.15 var(--font-display); } .done li span { color: #c1ccd3; }
+  .who dl { margin: 2rem 0 0; } .who dt { color: var(--muted); } .who dd { margin: 0 0 1.4rem; font-size: var(--step-1); font-weight: 700; } .who dd a { color: var(--brand); text-decoration: none; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for M. Hall Associates. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">M. Hall Associates<small>Fabrication, Cwmbran</small></span></a>
+  <a class="phone" href="tel:+441633860043">01633 860043</a>
+</header>
+<main id="top">
+
+  <section class="hero"><svg class="stair" viewBox="0 0 1100 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a stainless steel staircase with a handrail and glass panels"><defs>
+<linearGradient id="st" x2="0" y2="1"><stop stop-color="#fbfdfe"/><stop offset=".45" stop-color="#b9c3c9"/><stop offset="1" stop-color="#8b969d"/></linearGradient>
+<linearGradient id="po"><stop stop-color="#89949b"/><stop offset=".35" stop-color="#f7fafb"/><stop offset="1" stop-color="#7d8890"/></linearGradient>
+<linearGradient id="ht"><stop stop-color="#d9b45a"/><stop offset=".4" stop-color="#8d4a86"/><stop offset=".75" stop-color="#3350a8"/><stop offset="1" stop-color="#8fb4d8"/></linearGradient></defs>
+<path d="M40 580L1026 170V214L80 620Z" fill="#7b868d"/>
+<path d="M122 374L202 337V470L122 518Z" fill="#cfe6ee" fill-opacity=".55" stroke="#fff" stroke-width="2"/><path d="M226 326L306 289V422L226 470Z" fill="#cfe6ee" fill-opacity=".55" stroke="#fff" stroke-width="2"/><path d="M330 278L410 241V374L330 422Z" fill="#cfe6ee" fill-opacity=".55" stroke="#fff" stroke-width="2"/><path d="M434 230L514 193V326L434 374Z" fill="#cfe6ee" fill-opacity=".55" stroke="#fff" stroke-width="2"/><path d="M538 182L618 145V278L538 326Z" fill="#cfe6ee" fill-opacity=".55" stroke="#fff" stroke-width="2"/><path d="M642 134L722 97V230L642 278Z" fill="#cfe6ee" fill-opacity=".55" stroke="#fff" stroke-width="2"/><path d="M746 86L826 49V182L746 230Z" fill="#cfe6ee" fill-opacity=".55" stroke="#fff" stroke-width="2"/><path d="M850 38L930 1V134L850 182Z" fill="#cfe6ee" fill-opacity=".55" stroke="#fff" stroke-width="2"/><rect x="104" y="350" width="11" height="190" fill="url(#po)"/><rect x="101" y="343" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="101" y="529" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="208" y="302" width="11" height="190" fill="url(#po)"/><rect x="205" y="295" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="205" y="481" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="312" y="254" width="11" height="190" fill="url(#po)"/><rect x="309" y="247" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="309" y="433" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="416" y="206" width="11" height="190" fill="url(#po)"/><rect x="413" y="199" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="413" y="385" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="520" y="158" width="11" height="190" fill="url(#po)"/><rect x="517" y="151" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="517" y="337" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="624" y="110" width="11" height="190" fill="url(#po)"/><rect x="621" y="103" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="621" y="289" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="728" y="62" width="11" height="190" fill="url(#po)"/><rect x="725" y="55" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="725" y="241" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="832" y="14" width="11" height="190" fill="url(#po)"/><rect x="829" y="7" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="829" y="193" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="936" y="-34" width="11" height="190" fill="url(#po)"/><rect x="933" y="-41" width="17" height="15" rx="3" fill="url(#ht)"/><rect x="933" y="145" width="17" height="11" rx="2" fill="url(#ht)"/><rect x="60" y="540" width="130" height="13" fill="url(#st)"/><rect x="60" y="553" width="130" height="2.5" fill="#6d7880"/><rect x="164" y="492" width="130" height="13" fill="url(#st)"/><rect x="164" y="505" width="130" height="2.5" fill="#6d7880"/><rect x="268" y="444" width="130" height="13" fill="url(#st)"/><rect x="268" y="457" width="130" height="2.5" fill="#6d7880"/><rect x="372" y="396" width="130" height="13" fill="url(#st)"/><rect x="372" y="409" width="130" height="2.5" fill="#6d7880"/><rect x="476" y="348" width="130" height="13" fill="url(#st)"/><rect x="476" y="361" width="130" height="2.5" fill="#6d7880"/><rect x="580" y="300" width="130" height="13" fill="url(#st)"/><rect x="580" y="313" width="130" height="2.5" fill="#6d7880"/><rect x="684" y="252" width="130" height="13" fill="url(#st)"/><rect x="684" y="265" width="130" height="2.5" fill="#6d7880"/><rect x="788" y="204" width="130" height="13" fill="url(#st)"/><rect x="788" y="217" width="130" height="2.5" fill="#6d7880"/><rect x="892" y="156" width="130" height="13" fill="url(#st)"/><rect x="892" y="169" width="130" height="2.5" fill="#6d7880"/><path d="M70 372L1002 -69" stroke="#78848b" stroke-width="24" stroke-linecap="round"/><path d="M70 369L1002 -72" stroke="#dfe6ea" stroke-width="15" stroke-linecap="round"/><path d="M70 366L1002 -75" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><div class="wrap stack">
+    <h1>Staircases, railings and gates in stainless steel and aluminium</h1>
+    <p class="lede">Made to measure in our own factory in Cwmbran, South Wales.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441633860043">Call for a quote: 01633 860043</a><a class="button button-secondary" href="mailto:quotations@mhallassociatesltd.co.uk?subject=Quotation%20request">Email a drawing or photo</a></div>
+  </div></section>
+  <section class="block"><div class="wrap"><h2>What we make and fit</h2>
+    <div class="kit"><div><h3>Stairs and walkways</h3><p>Bespoke staircases for homes, shops and public buildings.</p></div><div><h3>Balustrades</h3><p>Stainless steel and glass.</p></div><div><h3>Gates and railings</h3><p>Bespoke work for homes and businesses.</p></div><div><h3>Signs, cladding and barriers</h3><p>Including enclosures for plant and air conditioning.</p></div><div><h3>Commercial kitchens</h3><p>Canopies, tables, sinks and shelving, plus maintenance.</p></div><div><h3>Gas interlock and electrical</h3><p>Fitted by qualified engineers and our own electrician.</p></div></div>
+  </div></section>
+  <section class="block done"><div class="wrap"><h2>Some of the jobs we have done</h2>
+    <ul><li><b>YMCA</b><span>Aluminium staircase</span></li><li><b>SPAR, Fairwater</b><span>Outside staircase</span></li><li><b>SAAB showroom</b><span>Bespoke staircase</span></li><li><b>Companies House</b><span>Bike rails, barrier cladding, a reception canopy and an air conditioning enclosure</span></li></ul>
+  </div></section>
+  <section class="block"><div class="wrap"><div class="cols two" style="margin-top:0"><div><h2>Kitchen deep cleaning</h2><p class="intro">Most insurers ask for proof. You get a photo diary, before and after, and a certificate of the work.</p></div><ul class="plain rows"><li>Canopies degreased, filters steam cleaned</li><li>Extractor fans</li><li>Ductwork</li><li>Kitchen equipment</li></ul></div></div></section>
+  <section class="block who" style="background:#eff2f4"><div class="wrap"><h2>Get a quote</h2>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441633860043">01633 860043</a></p></div><div><h3>Email</h3><p><a href="mailto:quotations@mhallassociatesltd.co.uk">quotations@<wbr>mhallassociatesltd.co.uk</a></p></div><div><h3>Find us</h3><address>The Old National Hire Centre<br>Oldbury Road<br>Cwmbran NP44 3JU</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Oldbury+Road+Cwmbran+NP44+3JU">Open in Maps</a></p></div></div>
+    <dl><dt>Planning drawings and design</dt><dd><a href="tel:+447879423346">07879 423 346</a></dd></dl>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>M. Hall Associates Ltd, The Old National Hire Centre, Oldbury Road, Cwmbran NP44 3JU.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441633860043">Call now</a>
+  <a class="button button-secondary" href="mailto:quotations@mhallassociatesltd.co.uk?subject=Quotation%20request">Get a quote</a>
+</nav>
+</body>
+</html>
