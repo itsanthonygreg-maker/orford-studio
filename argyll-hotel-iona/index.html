@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argyll Hotel, Isle of Iona: rooms and garden-grown food by the sea</title>
+<meta name="description" content="Small owner-run hotel in the village street on Iona, looking over the Sound. Sea view rooms, an organic garden and retreats in 2027. Call 01681 700334.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Cantarell:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#26303d; --muted:#5b6673; --brand:#24508f; --brand-ink:#fff; --line:#d9dfe6; --stone:#f0dfd9; --font-display:"Averia Serif Libre",Georgia,serif; --font-body:"Cantarell",system-ui,sans-serif; --radius-small:8px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2,h3 { font-weight: 700; letter-spacing: -0.015em; } h1 { line-height: 1.06; }
+  .mark { font: 700 1.35rem/1.1 var(--font-display); } .mark small { display: block; font: 400 var(--step--1)/1.4 var(--font-body); color: var(--muted); }
+  .hero img { width: 100%; height: clamp(15rem, 58vw, 34rem); object-fit: cover; object-position: 50% 60%; display: block; } .hero .text { padding-block: 1.8rem 0; } .hero .lede { margin: 1rem 0 1.5rem; }
+  @media (min-width: 60rem) { .hero { display: grid; grid-template-columns: 1fr minmax(0, 62%); align-items: center; } .hero .text { width: auto; max-width: none; margin: 0; padding: 0 3rem 0 max(var(--gutter), calc((100vw - 72rem) / 2 + var(--gutter))); order: -1; } .hero h1 { font-size: 3.5rem; } .hero img { height: 38rem; } }
+  .shut { background: var(--brand); color: #fff; padding: 1rem 0; } .shut p { max-width: none; margin: 0; }
+  .year { list-style: none; margin: 2rem 0 0; padding: 0; } .year li { display: grid; grid-template-columns: 5.2rem 1fr; gap: 1.1rem; padding: 1.05rem 0; border-top: 1px solid #d8bfb6; } .year b { font: 700 var(--step-1)/1.2 var(--font-display); color: var(--brand); } .year b small { display: block; font: 400 var(--step--1)/1.5 var(--font-body); color: var(--ink); } .year span { display: block; color: #55493f; }
+  @media (min-width: 56rem) { .year { columns: 2; column-gap: 4rem; } .year li { break-inside: avoid; } }
+  .pair { display: grid; gap: 1.8rem; } .pair img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 8px; display: block; } @media (min-width: 56rem) { .pair { grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; } .pair.flip > img { order: 2; } }
+  .day { margin-top: 1.4rem; } .rooms { display: grid; gap: .8rem; margin-top: 2rem; } .rooms img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 8px; } @media (min-width: 48rem) { .rooms { grid-template-columns: 1fr 1fr; gap: 1.4rem; } }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for the Argyll Hotel, Iona. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Argyll Hotel<small>Isle of Iona</small></span></a>
+  <a class="phone" href="tel:+441681700334">01681 700334</a>
+</header>
+<main id="top">
+
+  <section class="hero"><img src="hotel.jpg" width="1000" height="667" alt="The Argyll Hotel, a long pink granite house with blue window frames and daffodils along the wall">
+    <div class="text wrap"><h1>Come home to the Argyll</h1><p class="lede">A small hotel run by its owners, in the village street on Iona, looking over the Sound.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441681700334">Call 01681 700334</a><a class="button button-secondary" href="mailto:reception@argyllhoteliona.co.uk?subject=A%20room%20in%202027">Ask about a room</a></div></div></section>
+  <section class="shut" style="margin-top:2rem"><div class="wrap"><p>We are closed for the winter and taking bookings for 2027.</p></div></section>
+  <section class="block"><div class="wrap"><h2>Rooms from the 1860s, no two the same</h2><p class="intro">They are cosy rather than large. Breakfast is included, and dogs are welcome in every room.</p>
+    <div class="rooms"><img src="room1.jpg" width="1000" height="667" alt="Room 1, with a large bed, armchairs and a wood burning stove in a stone wall" loading=lazy><img src="double.jpg" width="1000" height="667" alt="A sea view double room with a wooden bed under a sloping ceiling" loading=lazy></div>
+    <div class="cols two"><ul class="plain rows"><li><strong>Room 1</strong><br>King size bed facing the sea, with a wood burning stove</li><li><strong>Sea view doubles</strong><br>Over the village street and the water</li></ul><ul class="plain rows"><li><strong>Twin and family rooms</strong><br>For up to three people</li><li><strong>Singles and rear doubles</strong><br>Quieter, on the garden and courtyard side</li></ul></div>
+  </div></section>
+  <section class="block" style="background:#eef3f8"><div class="wrap pair flip"><img src="fish.jpg" width="1000" height="667" alt="Pan roasted fish on garden greens in a white bowl" loading=lazy>
+    <div><h2>Dinner starts in the garden</h2><p class="intro">Our garden is certified by the Soil Association and fed with seaweed from the beach. Lamb, hogget and beef come from crofters on Mull and Iona.</p>
+    <div class="day"><table class="hours"><tr><th scope="row">Coffee and home baking</th><td>from 10am</td></tr><tr><th scope="row">Lunch</th><td>12 to 2pm</td></tr><tr><th scope="row">Afternoon tea</th><td>3 to 4.30pm</td></tr><tr><th scope="row">Dinner, please book</th><td>6 to 8pm</td></tr></table></div></div></div></section>
+  <section class="block" style="background:var(--stone)"><div class="wrap"><h2>Retreats in 2027</h2><p class="intro">Come on your own and spend a week with other people who write, paint, sing or need some quiet.</p>
+    <ol class="year">
+      <li><b>April<small>2 to 8</small></b><div><strong>Out of this World</strong><span>Writing, with Kenneth Steven</span></div></li>
+      <li><b>May<small>11 to 16</small></b><div><strong>Creative writing</strong><span>With Angela Locke</span></div></li>
+      <li><b>May<small>23 to 28</small></b><div><strong>History of art</strong><span>With Alice Foster. Fully booked, ask for the waiting list</span></div></li>
+      <li><b>Sept<small>23 to 29</small></b><div><strong>Sing, Dance, Pray</strong><span>An Iona pilgrimage, with Renee Trudeau</span></div></li>
+      <li><b>Oct<small>2 to 6</small></b><div><strong>Finding Space on Iona</strong><span>With Sarah Grocutt</span></div></li>
+      <li><b>Oct<small>18 to 23</small></b><div><strong>Lover Earth</strong><span>Writing for women, with Nicki Wilkins</span></div></li>
+      <li><b>Oct<small>23 to 29</small></b><div><strong>Finding the Island</strong><span>With Kenneth Steven</span></div></li>
+    </ol></div></section>
+  <section class="block"><div class="wrap pair"><img src="lawn.jpg" width="1000" height="667" alt="A tea tray on a picnic table on the lawn, with the Sound of Iona and Mull behind" loading=lazy>
+    <div><h2>Bring everyone</h2><p class="intro">We welcome groups from 7 people up to 28, and you can book the whole hotel for a weekend. For a wedding meal the dining room seats 50.</p></div></div></section>
+  <section class="block" style="background:#eef3f8"><div class="wrap"><h2>Talk to us</h2>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441681700334">01681 700334</a></p></div><div><h3>Email</h3><p><a href="mailto:reception@argyllhoteliona.co.uk">reception@argyllhoteliona.co.uk</a></p></div><div><h3>Find us</h3><address>Argyll Hotel<br>Isle of Iona<br>Argyll PA76 6SJ</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Argyll+Hotel+Isle+of+Iona+PA76+6SJ">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Argyll Hotel, Isle of Iona.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441681700334">Call now</a>
+  <a class="button button-secondary" href="mailto:reception@argyllhoteliona.co.uk?subject=A%20room%20in%202027">Ask about a room</a>
+</nav>
+</body>
+</html>

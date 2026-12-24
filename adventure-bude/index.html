@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adventure Bude, activity centre for schools and families in North Cornwall</title>
+<meta name="description" content="Surfing, canal and high ropes weeks in Bude, 200 m from the beach. School residentials, family summer holidays and day sessions. Call 01288 357970.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#1a2350; --muted:#545d84; --brand:#2b3490; --brand-ink:#fff; --line:#d6dbee; --red:#cf2430; --sky:#dfeafb; --font-display:"Lexend",system-ui,sans-serif; --font-body:"Lexend",system-ui,sans-serif; --radius-small:999px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  body { line-height: 1.6; } h1,h2 { font-weight: 700; letter-spacing: -0.04em; } h3 { font-weight: 700; letter-spacing: -0.02em; }
+  .mark { font: 700 1.25rem/1.1 var(--font-display); letter-spacing: -0.03em; color: var(--brand); }
+  .hero { background: linear-gradient(var(--brand) 0 72%, var(--sky) 72%); color: #fff; } .hero .wrap { display: grid; gap: 2rem; padding-top: 2.4rem; }
+  .hero h1 { font-size: clamp(2.35rem, 1.6rem + 3.4vw, 4.3rem); line-height: 1.03; max-width: 13ch; } .hero .lede { margin: 1.1rem 0 1.6rem; color: #dbe2ff; font-size: var(--step-1); }
+  .hero .button-primary { background: #fff; color: var(--brand); border-color: #fff; } .hero .button-secondary { color: #fff; border-color: #8f98e0; }
+  .tall { display: grid; grid-auto-flow: column; grid-auto-columns: 72%; gap: .7rem; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding: var(--gutter); }
+  .tall figure { margin: 0; scroll-snap-align: start; } .tall img { width: 100%; aspect-ratio: 5/7; object-fit: cover; border-radius: 18px; display: block; } .tall figcaption { color: var(--ink); padding: .7rem 0 0; font-weight: 500; }
+  @media (min-width: 60rem) { .hero { background: var(--brand); } .hero .wrap { grid-template-columns: 1fr 1.25fr; gap: 3.5rem; align-items: center; padding-block: 3rem 3.5rem; } .hero .tall figcaption { color: #fff; } .tall { grid-auto-flow: row; grid-template-columns: repeat(3,1fr); margin: 0; padding: 0; overflow: visible; } .tall figure:nth-child(2) { margin-top: 3rem; } }
+  .walk { background: var(--sky); padding-block: 2.2rem 2.6rem; } .walk p { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .8rem; font-weight: 700; margin: 0; max-width: none; } .walk i { display: block; height: 3px; background: repeating-linear-gradient(90deg, var(--red) 0 10px, transparent 10px 18px); } .walk small { display: block; font-weight: 400; color: var(--muted); font-size: var(--step--1); }
+  .trips { display: grid; margin-top: 1.8rem; } .trips article { border-top: 3px solid var(--brand); padding: 1.4rem 0 2rem; } .trips p { color: var(--muted); margin-top: .6rem; } .trips .fact { color: var(--red); font-weight: 700; }
+  @media (min-width: 56rem) { .trips { grid-template-columns: repeat(3,1fr); gap: 2.5rem; } }
+  .doit { background: var(--brand); color: #fff; } .doit .rows li { border-color: #ffffff3d; font-size: var(--step-1); font-weight: 500; } .doit h3 { color: #b9c4ff; font-weight: 500; font-size: var(--step-0); letter-spacing: 0; }
+  .doit .cols { gap: 2rem; } .doit h3 { margin-bottom: .7rem; }
+  blockquote { margin: 0; font-size: var(--step-2); line-height: 1.35; font-weight: 500; letter-spacing: -0.025em; max-width: 27ch; } blockquote footer { font-size: var(--step-0); font-weight: 400; letter-spacing: 0; color: var(--muted); margin-top: 1rem; }
+  .said { display: grid; gap: 2rem; } .said img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 18px; } @media (min-width: 56rem) { .said { grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; } }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Adventure Bude. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Adventure Bude</span></a>
+  <a class="phone" href="tel:+441288357970">01288 357970</a>
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap"><div><h1>A week outdoors, right by the sea in Bude</h1>
+    <p class="lede">Surfing, paddling, climbing and high ropes for schools, groups and families in North Cornwall.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441288357970">Call 01288 357970</a><a class="button button-secondary" href="mailto:adventure@adventure.uk.com?subject=Dates%20for%20a%20visit">Ask about dates</a></div></div>
+    <div class="tall" tabindex="0" role="group" aria-label="Pictures of the activities">
+      <figure><img src="canal.jpg" width="721" height="1024" alt="A full canoe of people in yellow helmets paddling away down a tree-lined canal"><figcaption>On Bude Canal</figcaption></figure>
+      <figure><img src="sea.jpg" width="723" height="1024" alt="A small group walking along a sea wall with the Atlantic behind them" loading=lazy><figcaption>By the Atlantic</figcaption></figure>
+      <figure><img src="ropes.jpg" width="778" height="1024" alt="Four people in helmets and harnesses holding hands on top of a high ropes pole" loading=lazy><figcaption>On the high ropes</figcaption></figure></div>
+  </div></section>
+  <section class="walk"><div class="wrap"><p><span>Your room<small>75 en-suite rooms</small></span><i></i><span>The beach<small>200 m away</small></span></p></div></section>
+  <section class="block"><div class="wrap"><h2>Pick your kind of visit</h2><div class="trips">
+    <article><h3>School and group residentials</h3><p>Usually Sunday afternoon to Friday, and built around what your group needs. Shorter stays are fine too.</p><p class="fact">Places for September and October 2027</p></article>
+    <article><h3>Family summer holidays</h3><p>Room only, bed and breakfast or half board. Join an activity each morning and afternoon, or go your own way.</p><p class="fact">Activities from age 7</p></article>
+    <article><h3>Day sessions in the holidays</h3><p>For anyone living or staying nearby. Equipment and a qualified instructor are included in every two-hour session.</p><p class="fact">£15 a session, £40 a full day with lunch</p></article>
+  </div></div></section>
+  <section class="block doit"><div class="wrap"><h2>What you can do here</h2><div class="cols two">
+    <div><h3>On the water</h3><ul class="plain rows"><li>Surfing at Summerleaze Beach</li><li>Bodyboarding</li><li>Kayaking</li><li>Canoeing</li><li>Dragon boating, with the whole group in one boat</li></ul></div>
+    <div><h3>On land</h3><ul class="plain rows"><li>High ropes, twelve metres up</li><li>60 ft climbing wall and bouldering</li><li>Caving, in tunnels under the centre</li><li>Mountain boarding</li><li>Team trail</li></ul></div>
+  </div></div></section>
+  <section class="block"><div class="wrap said"><blockquote>“The centre's tutors are amazing and the students love it so much that we have to provide tissues for the journey home!”<footer>Christine Dormand, Clyst Vale Community College</footer></blockquote>
+    <img src="bude.jpg" width="706" height="1024" alt="Bude from the air, with the canal and river winding down to the beach" loading=lazy></div></section>
+  <section class="block" style="background:var(--sky)"><div class="wrap"><h2>30 years of adventure in Bude</h2><p class="intro">The centre has a dining room for up to 350, a movie room, a disco, five-a-side pitches and a balcony for the sunset. Wi-Fi and parking are free.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441288357970">01288 357970</a></p></div><div><h3>Email</h3><p><a href="mailto:adventure@adventure.uk.com">adventure@adventure.uk.com</a></p></div><div><h3>Find us</h3><address>Adventure Bude, Belle Vue<br>Bude, Cornwall EX23 8JP</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Adventure+Bude+Belle+Vue+Bude+EX23+8JP">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Adventure Bude Ltd, Bude, Cornwall.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441288357970">Call now</a>
+  <a class="button button-secondary" href="mailto:adventure@adventure.uk.com?subject=Dates%20for%20a%20visit">Ask about dates</a>
+</nav>
+</body>
+</html>
