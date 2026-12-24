@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aaron Evans Architects, RIBA chartered practice in Bath</title>
+<meta name="description" content="Architects in Bath since 1978. Over 100 listed buildings converted, repaired or altered, and planning consent on difficult sites. Call 01225 466234.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#22282b; --muted:#5a6468; --brand:#285f67; --brand-ink:#fff; --line:#d8dddd; --stone:#e3c78f; --font-display:"Albert Sans",system-ui,sans-serif; --font-body:"Albert Sans",system-ui,sans-serif; --radius-small:0px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 700; letter-spacing: -0.03em; } h3 { font-weight: 700; letter-spacing: -0.01em; }
+  .mark { display: block; font: 700 1.2rem/1.1 var(--font-body); letter-spacing: -0.01em; } .mark small { display: block; font: 400 var(--step--1)/1.4 var(--font-body); color: var(--muted); letter-spacing: 0; }
+  .hero { position: relative; } .hero img { width: 100%; height: clamp(17rem, 52vw, 37rem); object-fit: cover; object-position: 60% 45%; }
+  .hero .panel { background: #fff; padding: 1.8rem 0 0; } .hero h1 { max-width: 14ch; }
+  .hero .lede { margin: 1.1rem 0 1.6rem; }
+  @media (min-width: 60rem) { .hero .panel { position: absolute; left: max(var(--gutter), calc((100vw - 72rem) / 2)); bottom: 0; width: 34rem; padding: 2.4rem 2.6rem 0 0; } .hero h1 { font-size: 3.5rem; } }
+  .places { display: grid; gap: 2.4rem; margin-top: 2.2rem; } .places figure { margin: 0; } .places img { width: 100%; aspect-ratio: 4/3; object-fit: cover; } .places .tall img { aspect-ratio: 5/7; }
+  .places figcaption { padding-top: .8rem; color: var(--muted); } .places strong { display: block; color: var(--ink); font-size: var(--step-1); }
+  @media (min-width: 52rem) { .places { grid-template-columns: 1.55fr 1fr; align-items: start; gap: 3rem; } }
+  .stone { background: var(--stone); } .stone .n { font: 700 clamp(4.5rem, 3rem + 9vw, 10rem)/.85 var(--font-display); letter-spacing: -0.06em; } .stone .cols { align-items: end; margin-top: 0; } .stone p { font-size: var(--step-1); max-width: 34ch; }
+  blockquote { margin: 0; font-size: var(--step-1); line-height: 1.45; max-width: 46ch; } blockquote footer { font-size: var(--step-0); color: var(--muted); margin-top: .9rem; }
+  .team li { display: flex; justify-content: space-between; gap: 1rem; } .team span { color: var(--muted); text-align: right; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Aaron Evans Architects. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Aaron Evans Architects<small>RIBA chartered practice, Bath</small></span></a>
+  <a class="phone" href="tel:+441225466234">01225 466234</a>
+</header>
+<main id="top">
+
+  <section class="hero"><img src="crescent.jpg" width="776" height="537" alt="Somerset Place, a curved Georgian terrace in Bath stone">
+    <div class="wrap"><div class="panel"><h1>Difficult site in Bath? Start here.</h1>
+    <p class="lede">We design new buildings and bring listed ones back into use, in a World Heritage City where consent is hard to win.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441225466234">Call 01225 466234</a><a class="button button-secondary" href="mailto:enquiries@aaronevans.com?subject=A%20project">Tell us about a project</a></div></div></div></section>
+  <section class="block"><div class="wrap"><h2>Buildings you may have walked past</h2>
+    <div class="places">
+      <figure><img src="door.jpg" width="776" height="537" alt="A blue-green front door beside a stone wall carved with the words Somerset Place" loading="lazy"><figcaption><strong>Somerset Place, Lansdown Hill</strong>The £6.5m final phase of a grade I listed crescent: a new five-storey town house and 11 apartments across three old ones. Completed in 2018.</figcaption></figure>
+      <figure class="tall"><img src="dome.jpg" width="382" height="537" alt="A round stone corner building with a domed roof and a balcony" loading="lazy"><figcaption><strong>Seven Dials</strong>A derelict site next to the Theatre Royal, turned into offices, shops, a restaurant and a nightclub in 1992.</figcaption></figure>
+    </div></div></section>
+  <section class="block stone"><div class="wrap"><div class="cols two"><div><p class="n">100+</p></div>
+    <p>listed buildings converted, altered, repaired or refurbished, at grade I, grade II* and grade II. Some of our new buildings stand on Scheduled Monuments.</p></div></div></section>
+  <section class="block"><div class="wrap"><div class="cols two" style="margin-top:0">
+    <div><h2>What we do</h2><p class="intro">From a first look at whether a scheme is possible, to handing over the finished building.</p></div>
+    <ul class="plain rows"><li>Architecture</li><li>Conservation and listed buildings</li><li>Masterplanning and urban design</li><li>Feasibility studies</li><li>Space planning and interiors</li><li>Sustainable design</li><li>Project management and contract administration</li><li>Principal designer (CDM 2015)</li></ul>
+  </div></div></section>
+  <section class="block" style="background:#eef2f2"><div class="wrap"><div class="cols two" style="margin-top:0">
+    <blockquote>“It is a pleasure to be associated with a project that has actually delivered fully on the expectations at the application stage.”<footer>Geoff Webber, Area Team Manager, Planning Services, Bath &amp; North East Somerset Council, on Kingsmead Odeon</footer></blockquote>
+    <blockquote>“I have always found the practice professional and thorough to the smallest detail.”<footer>On Minerva House</footer></blockquote>
+  </div></div></section>
+  <section class="block"><div class="wrap"><div class="cols two" style="margin-top:0"><div><h2>Who you will talk to</h2><p class="intro">The practice was founded in 1978. We work across the South West, South Wales, London and southern England.</p></div>
+    <ul class="plain rows team"><li>Kevin Murphy <span>Managing director</span></li><li>Richard Neville <span>Director</span></li><li>Philip Mitchell <span>Senior associate</span></li></ul></div>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441225466234">01225 466234</a></p></div><div><h3>Email</h3><p><a href="mailto:enquiries@aaronevans.com">enquiries@aaronevans.com</a></p></div><div><h3>Find us</h3><address>3 Gay Street<br>Bath BA1 2PH</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=3+Gay+Street+Bath+BA1+2PH">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Aaron Evans Architects Ltd. RIBA chartered practice.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441225466234">Call now</a>
+  <a class="button button-secondary" href="mailto:enquiries@aaronevans.com?subject=A%20project">Email us</a>
+</nav>
+</body>
+</html>

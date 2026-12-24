@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean Image (UK) Ltd, commercial cleaning and security in the West Midlands</title>
+<meta name="description" content="Cleaning and security from one company, for shops, offices, councils and events across the UK. Based in Kingswinford. Call 01384 279583.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#14233f; --muted:#56627a; --brand:#174291; --brand-ink:#fff; --line:#d5dcea; --green:#48ad7f; --font-display:"Schibsted Grotesk",system-ui,sans-serif; --font-body:"Schibsted Grotesk",system-ui,sans-serif; --radius-small:999px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 800; letter-spacing: -0.035em; } h3 { font-weight: 700; }
+  .mark { font: 800 1.45rem/1 var(--font-display); letter-spacing: -0.04em; color: var(--brand); } .mark b { color: #2c8a60; font-weight: 800; }
+  .hero { background: var(--brand); color: #fff; overflow: hidden; } .hero .wrap { padding-block: 2.6rem 0; }
+  .hero h1 { max-width: 12ch; font-size: clamp(2.6rem, 1.7rem + 4.6vw, 5.6rem); line-height: .98; } .hero .lede { margin: 1.2rem 0 1.7rem; color: #d7e2f8; max-width: 40ch; }
+  .hero .button-primary { background: #fff; color: var(--brand); border-color: #fff; } .hero .button-secondary { color: #fff; border-color: #8ba9df; }
+  .night { display: grid; grid-template-columns: 1fr; margin-top: 2.6rem; }
+  .night li { display: grid; grid-template-columns: 4.6rem 1fr; gap: 1rem; padding: .95rem 0; border-top: 1px solid #ffffff33; align-items: baseline; } .night time { font-weight: 800; font-size: var(--step-1); font-variant-numeric: tabular-nums; }
+  .night li:last-child { background: var(--green); color: #0d2a1d; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); border: 0; font-weight: 700; }
+  @media (min-width: 56rem) { .night { grid-template-columns: repeat(4,1fr); } .night li { display: block; padding: 1.3rem 1.2rem 1.8rem 0; } .night time { display: block; margin-bottom: .4rem; } .night li:last-child { margin: 0; padding: 1.3rem 1.3rem 1.8rem; } }
+  .one { display: grid; gap: 1.6rem; } @media (min-width: 56rem) { .one { grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; } }
+  .names { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; font: 700 var(--step-2)/1.35 var(--font-display); letter-spacing: -0.02em; margin-top: 1.6rem; color: var(--brand); }
+  blockquote { margin: 2.4rem 0 0; font-size: var(--step-1); line-height: 1.5; max-width: 58ch; } blockquote footer { font-size: var(--step-0); color: var(--muted); margin-top: .9rem; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Clean Image (UK) Ltd. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">clean<b>image</b></span></a>
+  <a class="phone" href="tel:+441384279583">01384 279583</a>
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap"><h1>Clean, safe and ready when you open</h1>
+    <p class="lede">One company for your cleaning, your security and your maintenance. One contact, one invoice, one monthly meeting.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441384279583">Call 01384 279583</a><a class="button button-secondary" href="mailto:sales@cleanimageuk.com?subject=Quotation">Ask for a quotation</a></div>
+    <ul class="plain night"><li><time>Close</time><span>Your team goes home</span></li><li><time>Evening</time><span>Our cleaners start, with a security officer on site if you need one</span></li><li><time>Night</time><span>Floors, windows, waste, and repairs that cannot be done in the day</span></li><li><time>Open</time><span>You walk in and get on with it</span></li></ul>
+  </div></section>
+  <section class="block"><div class="wrap"><h2>Trusted with busy places</h2>
+    <p class="names"><span>Harvey Nichols</span><span>Lyreco</span><span>Poundland</span><span>Birmingham Pride</span><span>Arcadian Centre</span><span>Wyre Forest District Council</span></p>
+    <blockquote>“As a prestigious store within the city, our image is extremely important to us and our clients and Clean Image never fail to impress.”<footer>Richard Morris, Finance and Operations Manager, Harvey Nichols</footer></blockquote>
+  </div></section>
+  <section class="block" style="background:#edf2fb"><div class="wrap"><h2>What do you need looked after?</h2><div class="cols two">
+    <ul class="plain rows"><li><strong>Shops, offices and leisure</strong><br>Daily cleaning outside your opening hours</li><li><strong>Industrial and new buildings</strong><br>Sparkle cleans before handover, by CSCS card holders</li><li><strong>Outdoors</strong><br>Jet washing, chewing gum removal, gutters, gritting and snow</li></ul>
+    <ul class="plain rows"><li><strong>Security</strong><br>SIA licensed officers, CCTV and car park control</li><li><strong>Events and exhibitions</strong><br>Before, during and after, including the streets around it</li><li><strong>Emergency clean-ups</strong><br>Call-outs at any time of the day or night</li></ul>
+  </div></div></section>
+  <section class="block"><div class="wrap one"><div><h2>Cleaning and security that talk to each other</h2><p class="intro">You get one team for the building instead of two suppliers, and one person to ring when something needs doing.</p></div>
+    <blockquote style="margin:0">“This will alleviate a lot of my time and effort making this option perfect sense. The hand over from our previous contractors has been seamless.”<footer>Jamie Mills, Facilities and Security Coordinator, Lyreco</footer></blockquote></div></section>
+  <section class="block" style="background:#edf2fb"><div class="wrap"><h2>Started by Jamie Scarrott in 1986</h2>
+    <p class="intro">The family has been in cleaning since 1974. Darren Blakeway joined in 1995, and the company holds ISO 9001 and ISO 14001 certificates.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441384279583">01384 279583</a></p></div><div><h3>Email</h3><p><a href="mailto:sales@cleanimageuk.com">sales@cleanimageuk.com</a></p></div><div><h3>Find us</h3><address>Dawley House<br>Dawley Brook Road<br>Kingswinford DY6 7BB</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Dawley+House+Dawley+Brook+Road+Kingswinford+DY6+7BB">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Clean Image (UK) Ltd, Kingswinford, West Midlands.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441384279583">Call now</a>
+  <a class="button button-secondary" href="mailto:sales@cleanimageuk.com?subject=Quotation">Get a quote</a>
+</nav>
+</body>
+</html>

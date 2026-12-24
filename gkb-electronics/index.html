@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GKB Electronics Ltd, power supply repair and design in Newbury</title>
+<meta name="description" content="Industrial power supplies repaired, matched, modified or designed from scratch, near Newbury. Approved repair facility for Pioneer Magnetics. Call 0870 4036508.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#20242c; --muted:#5d6470; --brand:#b34700; --brand-ink:#fff; --line:#d9dce1; --orange:#ff8a1f; --font-display:"Sora",system-ui,sans-serif; --font-body:"Sora",system-ui,sans-serif; --radius-small:4px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  body { font-size: 1rem; line-height: 1.65; } h1,h2 { font-weight: 700; letter-spacing: -0.045em; } h3 { font-weight: 600; letter-spacing: -0.02em; }
+  .mark { font: 700 1.2rem/1.15 var(--font-display); letter-spacing: -0.03em; } .mark small { display: block; font: 400 var(--step--1)/1.4 var(--font-body); color: var(--muted); letter-spacing: 0; }
+  .hero { background: var(--orange); color: #231405; } .hero .wrap { padding-block: 2.6rem 1.4rem; } .hero h1 { max-width: 13ch; font-size: clamp(2.4rem, 1.6rem + 4vw, 5rem); line-height: 1.02; } .hero .lede { margin: 1.2rem 0 1.7rem; max-width: 40ch; }
+  .hero .button-primary { background: #231405; border-color: #231405; } .hero .button-secondary { color: #231405; border-color: #231405; } .hero .button-secondary:hover { background: #231405; color: #fff; }
+  .hero svg { display: block; width: 100%; height: clamp(90px, 15vw, 190px); }
+  .routes { counter-reset: r; margin-top: 2.2rem; } .routes li { display: grid; gap: .35rem; padding: 1.5rem 0; border-top: 2px solid var(--ink); } .routes p { color: var(--muted); }
+  @media (min-width: 56rem) { .routes li { grid-template-columns: 1fr 1.4fr; gap: 3rem; padding: 1.8rem 0; } }
+  .makers { font: 600 var(--step-2)/1.45 var(--font-display); letter-spacing: -0.03em; margin-top: 1.4rem; max-width: 30ch; }
+  .depts li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; } .depts a { color: var(--brand); font-weight: 600; min-height: 32px; display: inline-flex; align-items: center; overflow-wrap: anywhere; }
+  .visit .big { font-size: var(--step-1); }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for GKB Electronics Ltd. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">GKB Electronics<small>Power supplies, Newbury</small></span></a>
+  <a class="phone" href="tel:+448704036508">0870 4036508</a>
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap"><h1>Power supply failed? We repair it.</h1>
+    <p class="lede">We have worked on electronic power supplies for more than 25 years. If yours cannot be saved, we will match it or build you a new one.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+448704036508">Call 0870 4036508</a><a class="button button-secondary" href="mailto:sales@gkbltd.co.uk?subject=Power%20supply%20repair">Email the part number</a></div></div><svg viewBox="0 0 1200 200" role="img" aria-label="A rough, uneven line on the left that becomes one steady line on the right" preserveAspectRatio="xMidYMid slice"><path d="M0 100 L30 100 45 40 62 168 80 74 98 130 120 20 140 176 162 66 184 150 206 48 230 140 252 88 276 156 300 62 324 126 350 84 376 120 404 90 432 111 462 95 494 105 530 100 1200 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg></section>
+  <section class="block"><div class="wrap"><h2>Four ways we can get you running</h2><ul class="plain routes">
+    <li><h3>Repair it</h3><p>Send us the unit. We are an approved repair facility for Pioneer Magnetics and know many other makers' supplies.</p></li>
+    <li><h3>Match it</h3><p>Beyond economical repair? We supply an equivalent with the same form, fit and function.</p></li>
+    <li><h3>Modify it</h3><p>Sometimes a standard supply is nearly right. We can change the voltage, add conformal coating or make it mechanically stronger.</p></li>
+    <li><h3>Design it</h3><p>We build complete custom supplies from proven, tested modules, so you keep the economies of an off-the-shelf unit.</p></li></ul></div></section>
+  <section class="block" style="background:#f1f3f5"><div class="wrap"><h2>Makes we know well</h2><p class="makers">Pioneer Magnetics, Electronic Measurements, Artesyn Technologies, International Power, Advance/Gould, Coutant-Lambda and Power One</p>
+    <p class="intro">Not on the list? Email us the name and part number on the label.</p></div></section>
+  <section class="block"><div class="wrap"><div class="cols two" style="margin-top:0"><div><h2>Speak to the right person</h2></div>
+    <ul class="plain rows depts"><li>Sales <a href="mailto:sales@gkbltd.co.uk">sales@gkbltd.co.uk</a></li><li>Accounts <a href="mailto:accounts@gkbltd.co.uk">accounts@gkbltd.co.uk</a></li><li>Linda Mills, administration <a href="mailto:lindamills@gkbltd.co.uk">lindamills@gkbltd.co.uk</a></li><li>Chris O'Leary, director <a href="mailto:chrisoleary@gkbltd.co.uk">chrisoleary@gkbltd.co.uk</a></li></ul></div>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+448704036508">0870 4036508</a></p></div><div><h3>Email</h3><p><a href="mailto:sales@gkbltd.co.uk">sales@gkbltd.co.uk</a></p></div><div><h3>Find us</h3><address>Unit 9, Orchard Business Park<br>Cottismore Farm, Kingsclere<br>Newbury RG20 4SY</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Orchard+Business+Park+Cottismore+Farm+Kingsclere+RG20+4SY">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>GKB Electronics Ltd, Kingsclere, Newbury.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+448704036508">Call now</a>
+  <a class="button button-secondary" href="mailto:sales@gkbltd.co.uk?subject=Power%20supply%20repair">Email us</a>
+</nav>
+</body>
+</html>

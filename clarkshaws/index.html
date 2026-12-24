@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarkshaws, brewery and taproom in Loughborough Junction, London</title>
+<meta name="description" content="Vegan beer brewed in a railway arch in Loughborough Junction, SW9. Taproom open Saturdays 2pm to 8pm. Bottles, mini-kegs and brew days.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#1b1a19; --muted:#5f5a55; --brand:#c23a10; --brand-ink:#fff; --line:#ddd8d3; --hop:#dbe8b4; --font-display:"Oswald",Impact,sans-serif; --font-body:"Karla",system-ui,sans-serif; --radius-small:3px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  body { font-size: 1.08rem; } h1,h2 { font-weight: 700; letter-spacing: -0.01em; line-height: 1.04; } h3 { font-weight: 500; }
+  .mark { font: 700 1.6rem/1 var(--font-display); }
+  .hero { background: var(--brand); color: #fff; } .hero img { width: 100%; height: clamp(12rem, 40vw, 27rem); object-fit: cover; object-position: 40% 40%; } .hero .wrap { padding-block: 1.9rem 2.6rem; }
+  .hero h1 { font-size: clamp(2.7rem, 1.7rem + 5.4vw, 6.2rem); max-width: 13ch; } .hero .lede { margin: 1rem 0 1.6rem; } .hero .button-primary { background: #fff; color: var(--brand); border-color: #fff; } .hero .button-secondary { color: #fff; border-color: #ffffff99; }
+  @media (min-width: 60rem) { .hero .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: end; padding-block: 2.6rem 3.4rem; } }
+  .pair { display: grid; gap: 1.8rem; align-items: center; } .pair img { width: 100%; aspect-ratio: 4/3; object-fit: cover; } .pair img.wide { aspect-ratio: 16/9; } @media (min-width: 56rem) { .pair { grid-template-columns: 1fr 1fr; gap: 3.5rem; } }
+  .beers { margin-top: 1.8rem; } .beers li { display: grid; grid-template-columns: 1fr auto; gap: .1rem 1rem; padding: 1rem 0; border-top: 1px solid var(--line); } .beers strong { font: 700 var(--step-1)/1.2 var(--font-display); } .beers b { font: 500 var(--step-1)/1.2 var(--font-display); color: var(--brand); } .beers span { grid-column: 1; color: var(--muted); max-width: 40ch; }
+  @media (min-width: 56rem) { .beers { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3.5rem; } }
+  .hop { background: var(--hop); } .hop ul { margin-top: 1.6rem; } .hop .rows li { border-color: #a9bd72; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Clarkshaws Brewery. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">CLARKSHAWS</span></a>
+  <a class="phone" href="tel:+447989402687">07989 402687</a>
+</header>
+<main id="top">
+
+  <section class="hero"><img src="bridge.jpg" width="1100" height="619" alt="The orange railway bridge at Loughborough Junction">
+    <div class="wrap"><div><h1>Turn off under the orange bridge for a pint</h1></div><div><p class="lede">Our brewery taproom is open on Saturdays, 2pm to 8pm. Drink here or take some home.</p>
+    <div class="actions"><a class="button button-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Clarkshaws+Brewery+497+Ridgway+Road+London+SW9+7EX">Get directions</a><a class="button button-secondary" href="mailto:clark@clarkshaws.co.uk?subject=Beer%20order">Order some beer</a></div></div></div></section>
+  <section class="block"><div class="wrap pair"><img class="wide" src="taproom.jpg" width="532" height="299" alt="A full Clarkshaws taproom inside a railway arch, under a banner that says award winning vegan beers" loading="lazy"><div><h2>Every beer here is vegan</h2><p class="intro">We were London's first microbrewery with a full range accredited by the Vegetarian Society. No fish products, and no artificial flavours or preservatives.</p></div></div></section>
+  <section class="block" style="background:#f5f2ef"><div class="wrap"><h2>What we brew</h2><ul class="plain beers">
+    <li><strong>Phoenix Rising</strong><b>4.0%</b><span>Easy session ale with hints of spice and chocolate</span></li><li><strong>Gorgon's Alive</strong><b>4.0%</b><span>Golden ale with honey and spice, and a bitter finish</span></li>
+    <li><strong>Hell Yeah! Lager</strong><b>5.3%</b><span>Honeysuckle and elderflower. SIBA South East bronze medal, 2016</span></li><li><strong>Hellhound IPA</strong><b>5.5%</b><span>Spicy with citrus orange, then oak and caramel</span></li>
+    <li><strong>White Out</strong><b>4.0%</b><span>Hoppy wheat IPA, refreshing and fruity</span></li><li><strong>Strange Brew</strong><b>4.0%</b><span>English pale ale with a grassy, herby finish</span></li></ul></div></section>
+  <section class="block"><div class="wrap pair"><div><h2>Beer for your party</h2><p class="intro">A 5 litre mini-keg pours about nine pints. Need more? Ask us about a barrel, or a special recipe for your wedding or birthday.</p><div class="actions" style="margin-top:1.4rem"><a class="button button-secondary" href="mailto:clark@clarkshaws.co.uk?subject=Beer%20for%20a%20party">Ask about a party</a></div></div><img src="stall.jpg" width="1067" height="800" alt="Two people from the brewery behind a stall with a keg and gift packs of beer" loading="lazy"></div></section>
+  <section class="block hop"><div class="wrap"><div class="cols two" style="margin-top:0"><div><h2>Good beer that stays local</h2></div><ul class="plain rows"><li>UK ingredients in our core ales</li><li>Brewed with renewable energy</li><li>Delivered by electric vehicle</li><li>Food waste turned into compost</li></ul></div></div></section>
+  <section class="block"><div class="wrap"><h2>Find the arch</h2><div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+447989402687">07989 402687</a></p></div><div><h3>Email</h3><p><a href="mailto:clark@clarkshaws.co.uk">clark@clarkshaws.co.uk</a></p></div><div><h3>Find us</h3><address>Arch 497, Ridgway Road<br>London SW9 7EX</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Clarkshaws+Brewery+497+Ridgway+Road+London+SW9+7EX">Open in Maps</a></p></div></div><p style="margin-top:1.6rem"><strong>Taproom:</strong> Saturdays, 2pm to 8pm</p></div></section>
+</main>
+<footer class="wrap site-footer"><p>Clarkshaws Brewing Company Ltd. Please drink responsibly.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+447989402687">Call now</a>
+  <a class="button button-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Clarkshaws+Brewery+497+Ridgway+Road+London+SW9+7EX">Directions</a>
+</nav>
+</body>
+</html>

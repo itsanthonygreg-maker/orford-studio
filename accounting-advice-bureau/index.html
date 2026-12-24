@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounting Advice Bureau, accountants in Oxford</title>
+<meta name="description" content="Friendly accountants in Oxford for sole traders and small companies. A free 30 minute consultation on Saturdays, 10am to 2pm.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#0f3440; --muted:#4f6b74; --brand:#0d6078; --brand-ink:#fff; --line:#cfe0e4; --sun:#ffb547; --font-display:"Bricolage Grotesque",system-ui,sans-serif; --font-body:"Figtree",system-ui,sans-serif; --radius-small:10px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2 { font-weight: 750; letter-spacing: -0.03em; } h3 { font-weight: 700; }
+  .mark { font: 750 1.2rem/1.1 var(--font-display); letter-spacing: -0.02em; } .mark small { display: block; font: 400 var(--step--1)/1.4 var(--font-body); color: var(--muted); letter-spacing: 0; }
+  .hero { background: #dff0f3; } .hero .wrap { padding-block: 2.4rem 3rem; display: grid; gap: 2.2rem; } .hero h1 { max-width: 12ch; font-size: clamp(2.5rem, 1.7rem + 4vw, 4.9rem); line-height: 1; } .hero .lede { margin: 1.1rem 0 1.6rem; }
+  @media (min-width: 60rem) { .hero .wrap { grid-template-columns: 1.15fr 1fr; align-items: center; padding-block: 4.6rem; gap: 4rem; } }
+  .week { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5,1fr); gap: .5rem; } .week li { background: #ffffffb8; border-radius: 10px; min-height: 4.2rem; padding: .55rem .65rem; color: var(--muted); }
+  .week .sat { grid-column: 1 / -1; background: var(--sun); color: #3b2500; padding: 1.2rem 1.3rem 1.4rem; } .sat strong { display: block; font: 750 var(--step-2)/1.1 var(--font-display); letter-spacing: -0.02em; margin: .2rem 0 .35rem; }
+  .swap { margin-top: 2rem; } .swap li { padding: 1.2rem 0; border-top: 1px solid var(--line); } .swap q { display: block; quotes: none; font: 700 var(--step-1)/1.25 var(--font-display); letter-spacing: -0.01em; } .swap span { display: block; color: var(--muted); margin-top: .35rem; max-width: 52ch; }
+  @media (min-width: 56rem) { .swap { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3.5rem; } }
+  blockquote { margin: 0; font-size: var(--step-1); line-height: 1.5; max-width: 44ch; } blockquote footer { color: #b9dbe4; font-size: var(--step-0); margin-top: .8rem; }
+  .callbar { grid-template-columns: 1fr; }
+  .said { background: var(--ink); color: #fff; } .said h2 { max-width: 16ch; }
+  
+</style>
+</head>
+<body data-email-only>
+<p class="concept-note">Concept preview made by Anthony for Accounting Advice Bureau. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Accounting Advice Bureau<small>Accountants in Oxford</small></span></a>
+  
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap"><div><h1>Bring us your accounts on Saturday</h1><p class="lede">Your first 30 minutes are free. Tell us what is on your plate and we will tell you what needs doing.</p>
+    <div class="actions"><a class="button button-primary" href="mailto:contact@aab-advice.co.uk?subject=Saturday%20consultation">Email to book a place</a></div></div>
+    <ul class="week" aria-label="Free consultations are on Saturdays"><li>Mon</li><li>Tue</li><li>Wed</li><li>Thu</li><li>Fri</li><li class="sat">Saturday<strong>Free 30 minutes, 10am to 2pm</strong>Please book your place first</li></ul></div></section>
+  <section class="block"><div class="wrap"><h2>Which of these sounds like you?</h2><ul class="plain swap">
+    <li><q>I am starting a business</q><span>We set up the company, give you a registered office and show you what records to keep.</span></li>
+    <li><q>My tax return is due</q><span>We work out the figures, complete your self assessment and tell you what you owe.</span></li>
+    <li><q>Payroll takes up my week</q><span>We run it for you, weekly or monthly, and send you the payslip information on time.</span></li>
+    <li><q>VAT makes my head spin</q><span>We prepare your VAT returns and submit them for you.</span></li>
+    <li><q>I do not know if I am making money</q><span>Monthly management accounts show what comes in, what goes out and what is left for tax.</span></li>
+    <li><q>I work in construction</q><span>We look after your CIS paperwork along with your accounts.</span></li></ul></div></section>
+  <section class="block said"><div class="wrap"><h2>What clients say about us</h2><div class="cols two">
+    <blockquote>“We realised that we took a heavy weight off our shoulders.”<footer>Marlon Naidoo, iDELIVER Ltd, on payroll</footer></blockquote>
+    <blockquote>“He is always there when I need help and advice, very approachable and friendly.”<footer>Hamzah Taynaz, Port Mahon</footer></blockquote></div></div></section>
+  <section class="block"><div class="wrap"><div class="cols two" style="margin-top:0"><div><h2>Everything we can take on</h2><p class="intro">Weekly, monthly or quarterly. Choose one thing or hand us the lot.</p></div>
+    <ul class="plain rows"><li>Year-end and management accounts</li><li>Self assessment and corporation tax</li><li>Bookkeeping, payroll and VAT returns</li><li>Company formation and Companies House filing</li><li>Registered office service</li><li>Cash flow forecasts</li></ul></div>
+    <div class="visit"><div><h3>Visit</h3><p>1 Windmill Road<br>Headington, Oxford OX3 7BL</p></div><div><h3>Email</h3><p><a href="mailto:contact@aab-advice.co.uk">contact@aab-advice.co.uk</a></p></div><div><h3>Free consultations</h3><p>Saturdays, 10am to 2pm</p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Accounting Advice Bureau Ltd, Oxford.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  
+  <a class="button button-primary" href="mailto:contact@aab-advice.co.uk?subject=Saturday%20consultation">Email to book a place</a>
+</nav>
+</body>
+</html>
