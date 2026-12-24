@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puretta, Sunninghill: facials, nails, waxing and brows, with prices</title>
+<meta name="description" content="Beauty salon at 13 High Street, Sunninghill. Environ and CACI facials, nails, waxing, lashes and brows. Open late on Thursdays. Call 01344 628282.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#2b343a; --muted:#5d6a72; --brand:#34434b; --brand-ink:#fff; --line:#d9dee1; --lilac:#e8e3ee; --plum:#66537f; --font-display:"Urbanist",system-ui,sans-serif; --font-body:"Urbanist",system-ui,sans-serif; --radius-small:999px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  body { font-weight: 500; } h1,h2 { font-weight: 300; letter-spacing: -0.035em; line-height: 1.05; } h3 { font-weight: 600; }
+  .mark { font: 300 1.9rem/1 var(--font-display); letter-spacing: -0.03em; }
+  .hero img { width: 100%; height: auto; } .hero .text { padding-block: 1.9rem 0; } .hero h1 { font-size: clamp(2.5rem, 1.7rem + 3.5vw, 4.4rem); max-width: 13ch; color: var(--plum); } .hero .lede { margin: 1.1rem 0 1.5rem; }
+  @media (min-width: 60rem) { .hero { width: min(100% - 2 * var(--gutter), 72rem); margin: 1rem auto 0; display: grid; grid-template-columns: 1fr 1.15fr; gap: 4rem; align-items: center; } .hero .text { width: auto; padding: 0; margin: 0; order: -1; } .hero img { border-radius: 10px; height: 25rem; object-fit: cover; } }
+  .open { background: var(--brand); color: #fff; margin-top: 2.4rem; } .open dl { display: grid; gap: 0; margin: 0; padding-block: 1.2rem; } .open dl div { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; } .open dt { color: #c5d0d6; } .open dd { margin: 0; font-weight: 600; } @media (min-width: 56rem) { .open { margin-top: 3.4rem; } .open dl { display: flex; flex-wrap: wrap; gap: 0 4rem; } .open dl div { justify-content: flex-start; } }
+  .prices { display: grid; gap: 1.5rem; } details { border-top: 1px solid var(--line); } details:last-of-type { border-bottom: 1px solid var(--line); } summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 64px; font-size: var(--step-1); font-weight: 500; } summary::-webkit-details-marker { display: none; } summary::after { content: ""; width: 12px; height: 12px; border: solid var(--plum); border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-3px,-3px); flex: none; margin-right: 4px; } details[open] summary::after { transform: rotate(225deg) translate(-3px,-3px); }
+  details .hours { max-width: none; margin-bottom: 1.4rem; } details .hours td { color: var(--plum); white-space: nowrap; padding-left: 1rem; } details .hours small { display: block; color: var(--muted); } details p { color: var(--muted); margin-bottom: 1.4rem; font-size: var(--step--1); }
+  @media (min-width: 56rem) { .prices { grid-template-columns: 1fr 1.5fr; gap: 5rem; } }
+  .good { background: var(--lilac); } .good .rows li { border-color: #cbc0d8; font-size: var(--step-1); font-weight: 500; } .good .rows { margin-top: 1.6rem; }
+  .her { display: grid; gap: 1.6rem; } .her .pics { display: grid; grid-template-columns: 1fr 1.3fr; gap: 8px; } .her .pics img { width: 100%; height: 100%; object-fit: cover; } .her p + p { margin-top: 1rem; } .her p { color: var(--muted); font-size: var(--step-1); } .her h2 { margin-bottom: 1.1rem; } @media (min-width: 56rem) { .her { grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; } }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Puretta. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">puretta</span></a>
+  <a class="phone" href="tel:+441344628282">01344 628282</a>
+</header>
+<main id="top">
+
+  <section class="hero"><img src="room.jpg" width="696" height="300" alt="A treatment room at Puretta, with a couch, grey towels and white cupboards">
+    <div class="text wrap"><h1>Old school beauty, back on the High Street</h1><p class="lede">Facials, nails, waxing, lashes and brows in Sunninghill at affordable prices, from therapists with over 25 years’ experience each.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441344628282">Call 01344 628282</a><a class="button button-secondary" href="mailto:info@puretta.co.uk?subject=An%20appointment%20at%20Puretta">Ask for an appointment</a></div></div></section>
+  <section class="open"><div class="wrap"><dl><div><dt>Monday to Friday</dt><dd>9am to 6pm</dd></div><div><dt>Thursday</dt><dd>open until 8pm</dd></div><div><dt>Saturday</dt><dd>9am to 5pm</dd></div></dl></div></section>
+  <section class="block"><div class="wrap prices"><div><h2>Prices</h2><p class="intro">A short version of our full list. Ring us for anything you cannot see.</p></div><div>
+    <details open><summary>Hands and feet</summary><table class="hours"><tr><th scope="row">Gel manicure</th><td>£30</td></tr><tr><th scope="row">Gel pedicure</th><td>£33</td></tr><tr><th scope="row">Gel spa manicure<small>with cuticles and a hand and arm massage</small></th><td>£36</td></tr><tr><th scope="row">Gel spa pedicure<small>with cuticles, hard skin removal and massage</small></th><td>£42</td></tr><tr><th scope="row">Builder gel (BIAB) or infills</th><td>£42</td></tr><tr><th scope="row">Quick manicure or pedicure, file and polish</th><td>£27</td></tr></table></details>
+    <details><summary>Environ facials</summary><table class="hours"><tr><th scope="row">Essential facial, 60 or 90 minutes</th><td>£70 / £90</td></tr><tr><th scope="row">Focus-on facial, 30 minutes</th><td>£50</td></tr><tr><th scope="row">Cool peel</th><td>£70</td></tr></table></details>
+    <details><summary>CACI facials</summary><table class="hours"><tr><th scope="row">Ultimate signature facial, 60 minutes</th><td>£68.50</td></tr><tr><th scope="row">Synergy signature facial, 60 minutes</th><td>£75</td></tr><tr><th scope="row">Synergy advanced facial, 90 minutes</th><td>£120</td></tr><tr><th scope="row">Eye revive</th><td>£40</td></tr></table><p>CACI is also cheaper as a course of six.</p></details>
+    <details><summary>Waxing</summary><table class="hours"><tr><th scope="row">Full leg</th><td>£35</td></tr><tr><th scope="row">Half leg</th><td>£25</td></tr><tr><th scope="row">Bikini</th><td>£18</td></tr><tr><th scope="row">Underarm</th><td>£16</td></tr><tr><th scope="row">Lip and chin</th><td>£15</td></tr><tr><th scope="row">Men’s chest</th><td>£35</td></tr></table></details>
+    <details><summary>Lashes and brows</summary><table class="hours"><tr><th scope="row">Eyebrow shape</th><td>£15</td></tr><tr><th scope="row">Eyebrow shape and tint</th><td>£20</td></tr><tr><th scope="row">Lash and brow tint</th><td>£26</td></tr><tr><th scope="row">Brow lamination, with shape and tint</th><td>£50</td></tr><tr><th scope="row">LVL lash lift, with tint</th><td>£55</td></tr></table><p>Tints and lifts need a patch test at least 24 to 48 hours before.</p></details>
+    <details><summary>Massage</summary><table class="hours"><tr><th scope="row">Deep tissue massage</th><td>£57</td></tr><tr><th scope="row">Back, neck and shoulder massage</th><td>£45</td></tr></table></details>
+  </div></div></section>
+  <section class="block good"><div class="wrap"><h2>Good to know</h2><ul class="plain rows"><li>Walk in customers are welcome.</li><li>Buy a course of five and the sixth is free.</li><li>Consultations are free, unless we tell you otherwise.</li><li>Gift vouchers are available.</li></ul></div></section>
+  <section class="block"><div class="wrap her"><div class="pics"><img src="front.jpg" width="307" height="300" alt="The Puretta shop front at 13 High Street, painted dark grey" loading=lazy><img src="bottles.jpg" width="399" height="300" alt="Environ skincare bottles on a white counter" loading=lazy></div>
+    <div><h2>Named after Sonja’s daughters</h2><p>Sonja trained at Farnborough College of Technology and qualified in 1992. She worked in the film industry and ran several salons across Berkshire.</p><p>Then she had a family, opened this one in Sunninghill and named it after her girls.</p></div></div></section>
+  <section class="block" style="background:#f0f3f4"><div class="wrap"><h2>Find us in Sunninghill</h2>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441344628282">01344 628282</a></p></div><div><h3>Email</h3><p><a href="mailto:info@puretta.co.uk">info@puretta.co.uk</a></p></div><div><h3>Find us</h3><address>13 High Street, Sunninghill<br>Berkshire SL5 9NQ</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Puretta+13+High+Street+Sunninghill+SL5+9NQ">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Puretta, 13 High Street, Sunninghill, Berkshire SL5 9NQ.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441344628282">Call now</a>
+  <a class="button button-secondary" href="mailto:info@puretta.co.uk?subject=An%20appointment%20at%20Puretta">Ask for a time</a>
+</nav>
+</body>
+</html>

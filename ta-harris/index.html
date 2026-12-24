@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T.A. Harris &amp; Son, Portobello: servicing, repairs, MOTs and used cars</title>
+<meta name="description" content="Family garage down Bellfield Lane in Portobello, Edinburgh, for over 40 years. Servicing, repairs, MOTs and checked used cars. Call 0131 669 5995.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#171c45; --muted:#565c7e; --brand:#1c2672; --brand-ink:#fff; --line:#cfd8ea; --pale:#dbe9fa; --red:#c9252b; --font-display:"Zilla Slab",Georgia,serif; --font-body:"Hanken Grotesk",system-ui,sans-serif; --radius-small:3px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2,h3 { font-weight: 700; letter-spacing: -0.015em; } h1 { line-height: 1.02; }
+  .mark { font: 700 1.3rem/1.1 var(--font-display); color: var(--brand); }
+  .hero { background: var(--pale); } .hero .wrap { display: grid; gap: 1.9rem; padding-block: 1.4rem 2.8rem; }
+  .board { background: var(--brand); color: #fff; padding: 9px; text-align: center; font-family: var(--font-display); box-shadow: 0 5px 0 #0e1545; } .board > div { border: 2px solid #fff; padding: 1.5rem .8rem 1.4rem; }
+  .board b { display: block; font-weight: 700; font-size: clamp(1.7rem, 9.7vw, 5rem); line-height: 1; letter-spacing: -0.01em; text-shadow: 3px 3px 0 var(--red); white-space: nowrap; } .board span { display: block; font-weight: 600; font-size: clamp(1.35rem, 5.4vw, 2.3rem); margin-top: .5rem; } .board small { display: block; border-top: 2px solid #fff; margin: 1rem auto 0; padding-top: .8rem; max-width: 19rem; font: 600 1.05rem/1.35 var(--font-display); }
+  .hero h1 { font-size: clamp(2.1rem, 1.5rem + 2.7vw, 3.5rem); max-width: 15ch; } .hero .lede { margin: .9rem 0 1.4rem; }
+  @media (min-width: 60rem) { .hero .wrap { grid-template-columns: 1.1fr 1fr; gap: 4rem; align-items: center; padding-block: 3.6rem 4.2rem; } .board b { font-size: 4.1rem; } .board > div { padding-block: 2.6rem 2.3rem; } }
+  .jobs { margin-top: 1.8rem; } .jobs article { padding: 1.2rem 0 1.4rem; border-top: 3px solid var(--brand); } .jobs h3 { font-size: var(--step-2); } .jobs p { color: var(--muted); margin-top: .4rem; } @media (min-width: 56rem) { .jobs { display: grid; grid-template-columns: repeat(3,1fr); gap: 2.5rem; } }
+  .why { background: var(--brand); color: #fff; } .why p { font: 600 var(--step-2)/1.3 var(--font-display); max-width: 30ch; } .why p + p { font: 400 var(--step-1)/1.5 var(--font-body); color: #cbd5f5; margin-top: 1rem; max-width: 46ch; }
+  .steps { counter-reset: s; list-style: none; margin: 1.8rem 0 0; padding: 0; } .steps li { counter-increment: s; display: grid; grid-template-columns: 2.8rem 1fr; padding: 1.1rem 0; border-top: 1px solid var(--line); } .steps li::before { content: counter(s); font: 700 var(--step-3)/.95 var(--font-display); color: var(--red); } .steps b { font: 700 var(--step-1)/1.2 var(--font-display); } .steps span { display: block; color: var(--muted); margin-top: .25rem; }
+  .find { background: var(--pale); padding: 1.6rem 1.4rem 1.8rem; margin-top: 2rem; } .find p { margin: .5rem 0 1.2rem; } @media (min-width: 56rem) { .cars { display: grid; grid-template-columns: 1.3fr 1fr; gap: 4rem; align-items: start; } .find { padding: 2.2rem; margin-top: 1.8rem; } }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for T.A. Harris &amp; Son. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">T.A. Harris &amp; Son</span></a>
+  <a class="phone" href="tel:+441316695995">0131 669 5995</a>
+</header>
+<main id="top">
+
+  <section class="hero"><div class="wrap"><div class="board"><div><b>T.A. Harris &amp; Son</b><span>Motor Engineers</span><small>9/1 Bellfield Lane, Portobello</small></div></div>
+    <div><h1>Portobello’s family garage for over 40 years</h1><p class="lede">Servicing, repairs and MOTs, and good used cars we have checked ourselves.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+441316695995">Call 0131 669 5995</a><a class="button button-secondary" href="mailto:servicing@taharris.co.uk?subject=Booking%20my%20car%20in">Email the garage</a></div></div>
+  </div></section>
+  <section class="block"><div class="wrap"><h2>Bring your car in for</h2><div class="jobs">
+    <article><h3>Servicing</h3><p>Carried out by our own trained staff, with the latest tools.</p></article>
+    <article><h3>Repairs</h3><p>Tell us what it is doing and we will find out why.</p></article>
+    <article><h3>MOTs</h3><p>Many of our customers have been coming to us for years.</p></article>
+  </div></div></section>
+  <section class="block why"><div class="wrap"><p>First class service at the lowest economical price.</p><p>We know that is an unusual aim in the motor trade. We have been in the same place for over 40 years, so it can be done.</p></div></section>
+  <section class="block"><div class="wrap"><h2>Used cars we stand behind</h2><div class="cars"><ol class="steps">
+      <li><div><b>Checked and serviced</b><span>Our own engineers go over the car and service it.</span></div></li>
+      <li><div><b>Valeted</b><span>Every car, before it goes on sale.</span></div></li>
+      <li><div><b>Sold with a warranty</b><span>From 3 to 12 months, depending on the age of the car.</span></div></li></ol>
+    <div class="find"><h3>After a particular car?</h3><p>From modest models to the luxury end, we can normally get it in a short time. Tell Gordon the make, the colour and your budget.</p><a class="button button-secondary" href="mailto:gordon@taharris.co.uk?subject=A%20car%20I%20am%20looking%20for&amp;body=Make%20and%20model%3A%0A%0AColour%3A%0A%0AMost%20I%20would%20like%20to%20pay%3A%0A%0AMy%20phone%20number%3A%0A">Tell Gordon what you want</a></div></div>
+  </div></section>
+  <section class="block" style="background:var(--pale)"><div class="wrap"><h2>Down Bellfield Lane</h2><p class="intro">In Portobello, Edinburgh. Ring first and we will find you a time.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+441316695995">0131 669 5995</a></p></div><div><h3>Email</h3><p><a href="mailto:servicing@taharris.co.uk">servicing@taharris.co.uk</a></p></div><div><h3>Find us</h3><address>9/1 Bellfield Lane, Portobello<br>Edinburgh EH15 2BL</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=T.A.+Harris+and+Son+Bellfield+Lane+Edinburgh+EH15+2BL">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>T.A. Harris &amp; Son, Motor Engineers, Portobello, Edinburgh.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+441316695995">Call now</a>
+  <a class="button button-secondary" href="mailto:servicing@taharris.co.uk?subject=Booking%20my%20car%20in">Email us</a>
+</nav>
+</body>
+</html>

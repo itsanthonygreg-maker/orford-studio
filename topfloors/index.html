@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topfloors, Northwich: tiles, wood, stone and vinyl floors in an old mill</title>
+<meta name="description" content="Three floors of tiles and flooring in Lostock Gralam, Northwich. Family run since 1972, supply only or fitted by our own team. Call 01606 47733.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aleo:wght@500;700&family=Rethink+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  :root { --paper:#fff; --ink:#262c14; --muted:#5d6350; --brand:#4d6314; --brand-ink:#fff; --line:#d9ddcb; --moss:#2f3b11; --grout:#e7e9df; --font-display:"Aleo",Georgia,serif; --font-body:"Rethink Sans",system-ui,sans-serif; --radius-small:4px; }
+
+  h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 4.4rem); }
+  h2 { font-size: var(--step-3); }
+  h3 { font-size: var(--step-1); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+  .topbar .name { text-decoration: none; line-height: 1.15; }
+  .topbar .phone { font-weight: 700; color: var(--brand); text-decoration: none; white-space: nowrap; }
+  @media (max-width: 47.99rem) { .topbar .phone { display: none; } }
+  .actions { display: grid; gap: 0.75rem; max-width: 25rem; }
+  @media (min-width: 48rem) { .actions { display: flex; flex-wrap: wrap; max-width: none; } }
+  .button-primary { font-size: 1.1rem; }
+  section.block { padding-block: clamp(3rem, 8vw, 5.5rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; }
+  .intro { color: var(--muted); font-size: var(--step-1); max-width: 46ch; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; margin-top: 2.2rem; }
+  @media (min-width: 56rem) { .cols { gap: 3.5rem; } .cols.two { grid-template-columns: 1fr 1fr; } .cols.three { grid-template-columns: repeat(3, 1fr); } }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 55.99rem) { .cols:has(> ul + ul) { gap: 0; } .cols > ul:not(:last-child) li:last-child { border-bottom: 0; } }
+  .rows li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 1px solid var(--line); }
+  .visit { display: grid; gap: 1.8rem; margin-top: 2rem; }
+  @media (min-width: 48rem) { .visit { grid-template-columns: repeat(3, 1fr); } }
+  .visit h3 { font: 500 var(--step-0)/1.4 var(--font-body); color: var(--muted); margin-bottom: 0.3rem; letter-spacing: 0; }
+  .visit a { font-weight: 650; color: var(--brand); overflow-wrap: anywhere; }
+  .visit .big { font-family: var(--font-num, var(--font-display)); font-variant-numeric: lining-nums; font-weight: 700; font-size: var(--step-2); text-decoration: none; line-height: 1.35; display: inline-block; min-height: 32px; }
+  .visit p a { display: inline-block; min-height: 32px; }
+  address { font-style: normal; }
+  .hours { border-collapse: collapse; width: 100%; max-width: 24rem; }
+  .hours th, .hours td { text-align: left; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  .hours td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .site-footer p { max-width: none; }
+
+
+  h1,h2,h3 { font-weight: 700; letter-spacing: -0.02em; } h1 { line-height: 1.04; }
+  .mark { font: 700 1.5rem/1 var(--font-display); letter-spacing: -0.02em; color: var(--brand); }
+  .hero img { width: 100%; height: clamp(14rem, 56vw, 30rem); object-fit: cover; object-position: 60% 50%; } .hero .text { padding-block: 1.8rem .4rem; } .hero .lede { margin: 1rem 0 1.5rem; } .hero h1 { font-size: clamp(2.2rem, 1.5rem + 3vw, 3.9rem); max-width: 14ch; }
+  @media (min-width: 60rem) { .hero { display: grid; grid-template-columns: 1fr minmax(0, 56%); align-items: stretch; } .hero .text { width: auto; margin: 0; order: -1; align-self: center; padding: 0 3rem 0 max(var(--gutter), calc((100vw - 72rem) / 2)); } .hero img { height: 34rem; } .hero h1 { font-size: 3.2rem; } }
+  .wall { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; background: var(--grout); border: 5px solid var(--grout); margin-top: 2rem; } .wall > * { min-width: 0; } .wall img { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; } .wall div { background: #fff; padding: .95rem; display: flex; flex-direction: column; justify-content: space-between; gap: .5rem; } .wall h3 { font-size: clamp(1.15rem, 5vw, 1.5rem); } .wall p { font-size: .92rem; line-height: 1.4; color: var(--muted); }
+  .wall div:nth-of-type(even) { background: var(--moss); color: #fff; } .wall div:nth-of-type(even) p { color: #d5dcbf; }
+  @media (max-width: 55.99rem) { .wall .f { order: 0; } .wall > :nth-child(3) { order: 1; } .wall > :nth-child(4) { order: 1; } .wall > :nth-child(3) { order: 2; } .wall > :nth-child(n+5) { order: 3; } .wall > :nth-child(7) { order: 5; } .wall > :nth-child(8) { order: 4; } }
+  @media (min-width: 56rem) { .wall { grid-template-columns: repeat(4, 1fr); } .wall div { padding: 1.4rem; } .wall h3 { font-size: 1.7rem; } .wall p { font-size: 1.02rem; } .wall > :nth-child(5) { order: 2; } .wall > :nth-child(6) { order: 1; } .wall > :nth-child(7) { order: 4; } .wall > :nth-child(8) { order: 3; } }
+  .fit { background: var(--brand); color: #fff; } .fit .intro { color: #e3ebc9; } .fit .rows li { border-color: #ffffff47; } .fit .rows b { display: block; font: 700 var(--step-1)/1.3 var(--font-display); }
+  .mill { display: grid; gap: 1.8rem; } .mill img { width: 100%; aspect-ratio: 5/3; object-fit: cover; } @media (min-width: 56rem) { .mill { grid-template-columns: 1fr 1.1fr; gap: 4rem; align-items: center; } } .mill .rows { margin-top: 1.4rem; }
+  
+</style>
+</head>
+<body>
+<p class="concept-note">Concept preview made by Anthony for Topfloors. This is not the official site.</p>
+<header class="wrap topbar">
+  <a class="name" href="#top"><span class="mark">Topfloors</span></a>
+  <a class="phone" href="tel:+44160647733">01606 47733</a>
+</header>
+<main id="top">
+
+  <section class="hero"><img src="aisle.jpg" width="1000" height="600" alt="The Topfloors showroom, with racks of floor tiles and wood on both sides of the aisle">
+    <div class="text wrap"><h1>Three floors of flooring in an old Northwich mill</h1><p class="lede">Tiles, wood, stone and vinyl to see and touch, all with the price on. Family run since 1972.</p>
+    <div class="actions"><a class="button button-primary" href="tel:+44160647733">Call 01606 47733</a><a class="button button-secondary" href="mailto:sales@topfloors.net?subject=A%20question%20about%20a%20floor">Ask about a floor</a></div></div></section>
+  <section class="block"><div class="wrap"><h2>What would you like underfoot?</h2>
+    <div class="wall"><img src="mosaic.jpg" width="600" height="600" alt="Sample boards of small glass and stone mosaic tiles" loading=lazy>
+      <div><h3>Tiles</h3><p>Ceramic, porcelain, glazed and quarry. Marazzi, Original Style, Winchester.</p></div>
+      <img src="oak.jpg" width="660" height="440" alt="Pale oak floor in front of a lit fireplace" loading=lazy>
+      <div><h3>Wood</h3><p>Solid, engineered, blocks and laminate. Ted Todd, V4, Boen, Haro.</p></div>
+      <img src="stone.jpg" width="330" height="434" alt="Bathroom floor and wall in warm natural stone" loading=lazy>
+      <div><h3>Stone and slate</h3><p>Travertine, marble, limestone, sandstone and slate.</p></div>
+      <img src="vinyl.jpg" width="230" height="280" alt="Kitchen table on a herringbone wood-look vinyl floor" loading=lazy>
+      <div><h3>Vinyl</h3><p>Approved installers for Amtico and Karndean.</p></div></div>
+  </div></section>
+  <section class="block fit"><div class="wrap"><h2>Fitted by our own craftsmen, or take it home yourself</h2><div class="cols two" style="gap:0 3.5rem">
+    <ul class="plain rows"><li><b>Supply and fit</b>Our own team is experienced in every product we sell.</li><li><b>Supply only</b>You get the same advice if you are laying it yourself.</li><li><b>Underfloor heating</b>Installed before the new floor goes down.</li></ul>
+    <ul class="plain rows"><li><b>Repair and restoration</b>For old wood floors and Victorian tiles.</li><li><b>Schools, health service, shops and offices</b>Including changing rooms and accessible shower rooms.</li></ul></div></div></section>
+  <section class="block"><div class="wrap mill"><img src="bath.jpg" width="1000" height="451" alt="A full bathroom built in the showroom, with a bath, basin and stone tiles" loading=lazy><div><h2>Worth the drive to the mill</h2><ul class="plain rows"><li>Full bathrooms set up so you can see the tiles in place</li><li>Many samples to look through</li><li>Every range is priced</li><li>Parking on site</li></ul></div></div></section>
+  <section class="block" style="background:var(--grout)"><div class="wrap"><h2>On the edge of Northwich</h2><p class="intro">Ring before you set off and we will tell you when we are open.</p>
+    <div class="visit"><div><h3>Call</h3><p><a class="big" href="tel:+44160647733">01606 47733</a></p></div><div><h3>Email</h3><p><a href="mailto:sales@topfloors.net">sales@topfloors.net</a></p></div><div><h3>Find us</h3><address>280 Manchester Road, Lostock Gralam<br>Northwich, Cheshire CW9 7PY</address><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Topfloors+280+Manchester+Road+Northwich+CW9+7PY">Open in Maps</a></p></div></div>
+  </div></section>
+</main>
+<footer class="wrap site-footer"><p>Topfloors Ltd, 280 Manchester Road, Lostock Gralam, Northwich.</p></footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a class="button button-primary" href="tel:+44160647733">Call now</a>
+  <a class="button button-secondary" href="mailto:sales@topfloors.net?subject=A%20question%20about%20a%20floor">Ask about a floor</a>
+</nav>
+</body>
+</html>
